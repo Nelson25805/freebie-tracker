@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T21:50:48.290Z",
-  "totalFree": 34,
+  "fetchedAt": "2026-11-30T02:06:09.064Z",
+  "totalFree": 33,
   "totalUpcoming": 9,
   "games": [
     {
@@ -169,7 +169,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-11-27T17:46:16.221Z",
-      "offerEnd": "2026-11-30T14:00:59.488Z",
+      "offerEnd": "2026-11-30T14:00:59.391Z",
       "platforms": [
         "PC"
       ]
@@ -790,25 +790,6 @@
       "offerEnd": null,
       "platforms": [
         "Epic Games"
-      ]
-    },
-    {
-      "id": "steam-3859",
-      "store": "steam",
-      "storeName": "Steam",
-      "title": "Vertical Drop Heroes HD Steam Key Giveaway",
-      "slug": "3859",
-      "storeUrl": "https://www.gamerpower.com/open/vertical-drop-heroes-hd-steam-key-giveaway",
-      "seller": "Steam",
-      "description": "Claim your free Vertical Drop Heroes HD Steam key via Fanatical and keep this Steam game forever! Vertical Drop Heroes is a 2d procedural platformer RPG with roguelike elements. Don´t miss it!",
-      "image": "https://www.gamerpower.com/offers/1b/6b0967296e680.jpg",
-      "originalPrice": 699,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-11-27T06:19:05.000Z",
-      "offerEnd": "2026-11-28T23:59:00.000Z",
-      "platforms": [
-        "PC"
       ]
     },
     {
