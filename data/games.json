@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-01T09:32:24.756Z",
+  "fetchedAt": "2026-12-02T05:30:58.725Z",
   "totalFree": 32,
-  "totalUpcoming": 9,
+  "totalUpcoming": 6,
   "games": [
     {
       "id": "0623017cf9f341efbe07557f46beb4e8",
@@ -55,10 +55,10 @@
       "description": "Eternal Threads is a single-player, first-person story-driven puzzle game of time manipulation, choice and consequence.",
       "image": "https://cdn1.epicgames.com/spt-assets/08813e055af64315b8a55b2e521f4e04/eternal-threads-1vm6i.jpg",
       "originalPrice": 1999,
-      "discountPrice": 399,
+      "discountPrice": 1999,
       "status": "upcoming",
-      "offerStart": "2026-11-27T16:00:00.000Z",
-      "offerEnd": "2026-12-01T15:00:00.000Z"
+      "offerStart": "2026-12-10T16:00:00.000Z",
+      "offerEnd": "2027-01-07T16:00:00.000Z"
     },
     {
       "id": "be5600439b434624802764f704755cde",
@@ -156,68 +156,6 @@
       "offerEnd": "2026-12-10T16:00:00.000Z"
     },
     {
-      "id": "psplus-dead-island-2",
-      "store": "psplus",
-      "storeName": "PlayStation Plus",
-      "title": "Dead Island 2",
-      "slug": "",
-      "storeUrl": "https://store.playstation.com",
-      "seller": "PS5 / PS4",
-      "description": "Welcome to HELL-A. The City of Angels has been transformed into a hellish sprawl, its populace now mutated into disgusting zombies with an insatiable appetite for humans. In this extensive, visceral RPG experience you’ll journey to iconic LA locations, taking on quests, meeting eccentric survivors and enjoying a joyously pulpy narrative along the way. The game’s brutal melee combat gives you access to an expansive array of inventive zombie-slaying weaponry that lets you slice, smash and tear through the hordes before they get the chance to do the same to you. Explore the game’s expansive world alone, or practice strength in numbers in online three-player co-op to increase your chances of survival.",
-      "image": "https://blog.playstation.com/tachyon/2026/10/2c7339f1eb2120dc035b6cf966466b10eb243945-scaled.jpeg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-10-28T15:31:43.000Z",
-      "offerEnd": "2026-12-01T17:00:00.000Z",
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "sourcePost": "https://blog.playstation.com/2026/10/28/playstation-plus-monthly-games-for-november-dead-island-2-tomb-raider-iv-vi-remastered-monster-train-2/"
-    },
-    {
-      "id": "psplus-tomb-raider-iv-vi-remastered",
-      "store": "psplus",
-      "storeName": "PlayStation Plus",
-      "title": "Tomb Raider IV - VI Remastered",
-      "slug": "",
-      "storeUrl": "https://store.playstation.com",
-      "seller": "PS5 / PS4",
-      "description": "Play the next series of Tomb Raider adventures in this remastered collection of the Darkness Trilogy, which includes&nbsp;",
-      "image": "https://blog.playstation.com/tachyon/2026/10/e3fcf7e2648fbf2a9088abe339bbaf216adde4d6-scaled.jpeg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-10-28T15:31:43.000Z",
-      "offerEnd": "2026-12-01T17:00:00.000Z",
-      "platforms": [
-        "PS5",
-        "PS4"
-      ],
-      "sourcePost": "https://blog.playstation.com/2026/10/28/playstation-plus-monthly-games-for-november-dead-island-2-tomb-raider-iv-vi-remastered-monster-train-2/"
-    },
-    {
-      "id": "psplus-monster-train-2",
-      "store": "psplus",
-      "storeName": "PlayStation Plus",
-      "title": "Monster Train 2",
-      "slug": "",
-      "storeUrl": "https://store.playstation.com",
-      "seller": "PS5",
-      "description": "This single player deckbuilding roguelite sees you command clans formed of a makeshift alliance between former angels and demons, as they work together to oust powerful beings known as Titans, who have seized control of Heaven. Now, you must command these clans aboard newly forged trains, and embark on your journey through Hell, Heaven, and the Abyss, to defeat the Titans before they destroy this world. Choose from a selection of five brand new clans, each with its own unique strengths and gameplay to forge strategies fitting your personal playstyle. With three vertical levels to defend against dangerous new enemies, you’ll need to recruit powerful new units, upgrade cards, and experiment to survive.&nbsp;",
-      "image": "https://blog.playstation.com/tachyon/2026/10/5142098b9fe908ee2068029a22023ae6650f04ce-scaled.jpeg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-10-28T15:31:43.000Z",
-      "offerEnd": "2026-12-01T17:00:00.000Z",
-      "platforms": [
-        "PS5"
-      ],
-      "sourcePost": "https://blog.playstation.com/2026/10/28/playstation-plus-monthly-games-for-november-dead-island-2-tomb-raider-iv-vi-remastered-monster-train-2/"
-    },
-    {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
       "store": "psplus",
       "storeName": "PlayStation Plus",
@@ -229,8 +167,8 @@
       "image": "https://blog.playstation.com/tachyon/2026/11/393a7151bd4ebdcfaec45d08f6598f81ccc842af-scaled.jpg?fit=1024%2C1024",
       "originalPrice": null,
       "discountPrice": 0,
-      "status": "upcoming",
-      "offerStart": "2026-12-01T17:00:00.000Z",
+      "status": "free",
+      "offerStart": "2026-11-25T16:30:15.000Z",
       "offerEnd": "2027-01-05T17:00:00.000Z",
       "platforms": [
         "PS5",
@@ -250,8 +188,8 @@
       "image": "https://blog.playstation.com/tachyon/2026/11/31b101a1fe6a6fcebcb2cb8afb3e7a50013465da-scaled.jpg?fit=1024%2C1024",
       "originalPrice": null,
       "discountPrice": 0,
-      "status": "upcoming",
-      "offerStart": "2026-12-01T17:00:00.000Z",
+      "status": "free",
+      "offerStart": "2026-11-25T16:30:15.000Z",
       "offerEnd": "2027-01-05T17:00:00.000Z",
       "platforms": [
         "PS5",
@@ -271,8 +209,8 @@
       "image": "https://blog.playstation.com/tachyon/2026/11/2bb62e662b96a987bd43c0d685c1f7fb65109a19-scaled.jpg?fit=1024%2C1024",
       "originalPrice": null,
       "discountPrice": 0,
-      "status": "upcoming",
-      "offerStart": "2026-12-01T17:00:00.000Z",
+      "status": "free",
+      "offerStart": "2026-11-25T16:30:15.000Z",
       "offerEnd": "2027-01-05T17:00:00.000Z",
       "platforms": [
         "PS4"
