@@ -1,4 +1,3 @@
-{"fetchedAt":"2026-09-03T12:37:51.843Z","stores":{"epic":{"count":7},"gog":{"count":0},"psplus":{"count":4},"prime":{"count":29},"steam":{"count":1}}}
 {"fetchedAt":"2026-09-03T17:50:22.598Z","stores":{"epic":{"count":5},"gog":{"count":0},"psplus":{"count":4},"prime":{"count":30},"steam":{"count":1}}}
 {"fetchedAt":"2026-09-03T22:44:53.093Z","stores":{"epic":{"count":5},"gog":{"count":0},"psplus":{"count":4},"prime":{"count":30},"steam":{"count":1}}}
 {"fetchedAt":"2026-09-04T12:36:41.442Z","stores":{"epic":{"count":5},"gog":{"count":0},"psplus":{"count":4},"prime":{"count":30},"steam":{"count":1}}}
@@ -266,3 +265,4 @@
 {"fetchedAt":"2026-12-01T09:32:24.756Z","stores":{"epic":{"count":8},"gog":{"count":0},"psplus":{"count":6},"prime":{"count":26},"steam":{"count":1}}}
 {"fetchedAt":"2026-12-02T05:30:58.725Z","stores":{"epic":{"count":8},"gog":{"count":0},"psplus":{"count":3},"prime":{"count":26},"steam":{"count":1}}}
 {"fetchedAt":"2026-12-02T12:32:31.659Z","stores":{"epic":{"count":8},"gog":{"count":0},"psplus":{"count":3},"prime":{"count":26},"steam":{"count":1}}}
+{"fetchedAt":"2026-12-02T16:13:35.009Z","stores":{"epic":{"count":8},"gog":{"count":1},"psplus":{"count":3},"prime":{"count":26},"steam":{"count":1}}}

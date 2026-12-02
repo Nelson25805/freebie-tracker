@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T12:32:31.659Z",
-  "totalFree": 32,
+  "fetchedAt": "2026-12-02T16:13:35.009Z",
+  "totalFree": 33,
   "totalUpcoming": 6,
   "games": [
     {
@@ -154,6 +154,25 @@
       "status": "upcoming",
       "offerStart": "2026-12-03T16:00:00.000Z",
       "offerEnd": "2026-12-10T16:00:00.000Z"
+    },
+    {
+      "id": "gog-overclocked-a-history-of-violence",
+      "store": "gog",
+      "storeName": "GOG",
+      "title": "Overclocked: A History of Violence",
+      "slug": "overclocked_a_history_of_violence",
+      "storeUrl": "https://www.gog.com/en/game/overclocked_a_history_of_violence",
+      "seller": "GOG",
+      "description": "By clicking the ‘Add to library’ button, I agree to receive marketing communications from GOG on my email address and through GOG services and GOG’s Trusted Partners’ services, to get Overclocked: A History of Violence. See our Privacy policy.",
+      "image": "https://images.gog-statics.com/fb019256dc5372861f1a97ade5637c6b894418f9f8bc5edcee22400d5ee55d24_giveaway_465w.webp",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": "2026-12-02T15:59:44.655Z",
+      "offerEnd": "2026-12-05T14:01:00.655Z",
+      "platforms": [
+        "PC"
+      ]
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
