@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T16:34:06.551Z",
-  "totalFree": 30,
+  "fetchedAt": "2026-12-03T20:43:05.140Z",
+  "totalFree": 32,
   "totalUpcoming": 6,
   "games": [
     {
@@ -150,7 +150,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-02T15:59:44.655Z",
-      "offerEnd": "2026-12-05T14:01:00.455Z",
+      "offerEnd": "2026-12-05T14:00:59.621Z",
       "platforms": [
         "PC"
       ]
@@ -351,6 +351,44 @@
       ]
     },
     {
+      "id": "prime-mouse-p-i-for-hire",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "MOUSE: P.I. For Hire",
+      "slug": "mouse-p-i-for-hire",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCSHWGM?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "MOUSE: P.I. For Hire is an action-packed first-person shooter that draws inspiration from the classic cartoons of the 1930s. Its black and white rubber hose visuals are drawn by hand, frame by frame, delivering a striking vintage aesthetic. Unravel layers of corruption with a thrilling noir-fueled detective story, lively environments to explore, an original big band jazz soundtrack, and a fully-loaded arsenal of cartoon weapons and devastating power-ups.",
+      "image": "https://m.media-amazon.com/images/I/C1keGZnHZzL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-adventure-time-pirates-of-the-enchiridion",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Adventure Time: Pirates of the Enchiridion",
+      "slug": "adventure-time-pirates-of-the-enchiridion",
+      "storeUrl": "https://luna.amazon.com/detail/B09HRDYHLJ?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Ahoy! The Land of Ooo is underwater and it’s up to Finn and Jake to find out why. Join our heroes as they explore the high seas, search for hidden clues, interrogate shady suspects and fight pirates to solve the mystery and save their waterlogged world!Key Features:• Explore the Land of Ooo freely, discover secrets and collect loot with playable fan-favourite characters, Finn, Jake, BMO and Marceline.• Set sail across the high seas between kingdoms and venture into uncharted territories to figure out what’s going on.• Upgrade your heroes, use items, spells, potions and unique ultimate hero abilities to battle bad guys in fast-paced tactical combat.• An all new Adventure Time story, voiced by the series cast.",
+      "image": "https://m.media-amazon.com/images/I/B12vF1AytES._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
       "id": "prime-nba-the-run",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -360,6 +398,25 @@
       "seller": "Prime Gaming",
       "description": "We’re taking it back to the streets. NBA THE RUN is a fast-paced, online 3v3 street basketball game, played above-the-rim and packed with posterizing moments, ankle-breaking tricks and a unique, signature style. Take your favorite NBA stars to iconic streetball courts around the world and stack wins, earn cred and become the GOAT of THE RUN.DON'T GET KNOCKED OUTPlay Solos or Squads, the choice is yours. Face off against the best of the best in online multiplayer Knockout Tournaments spanning the globe on legendary streetball courts from Venice Beach, to The Tenement in the Philippines, and more. Lock in, win, advance, repeat.BECOME THE GOATGameplay is fast, fluid and responsive. Powered by true rollback netcode, your moves on the sticks will sync instantaneously – cross up an aggressive defender, pull down a towering block, or throw up a lob out of a spin move for a game winning alley-oop.DEFENSE WINS CHIPSIt’s not only about the high flying dunks, stepback logo 3s and ankle breakers – in NBA THE RUN, defense is just as fun, and powerful, as offense. Thunderous blocks, diving for loose balls, huge steals, and all-out physicality on D can lead to a W and will get you just as hyped.STREETBALL WITH STYLEEverything about NBA THE RUN is handcrafted and stylized to deliver a completely unique look and feel. Authentic to the sport of basketball and visually in a lane of its own - there isn’t another basketball game on the market that looks, feels or plays like NBA THE RUN.",
       "image": "https://m.media-amazon.com/images/I/D17d2f48gdL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-warhammer-40-000-space-marine-2",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "slug": "warhammer-40-000-space-marine-2",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCV3TN7?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Your Craft is Death. Embody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors. Hold at bay the horrors of the galaxy in epic battles on far-flung planets with your deadly abilities and devastating weaponry. Uncover dark secrets to drive back the everlasting night and prove your ultimate loyalty to humanity. Crush the Tyranid swarms. Defend humanity.● Purge the relentless Tyranid swarms as legendary Space Marine Titus in a spectacular new campaign. Play solo or with up to 2 friends in 3 player co-op.● Enjoy intense, gory and fast-paced third-person action with hundreds of enemies on screen, from the creators of blockbuster co-op shooter World War Z.● Defend the Imperium as your own Space Marine in an endlessly brutal and replayable PvE missions up to 3 players featuring 7 classes, unlocking new skills and cosmetics.● Wage eternal war on your enemies in ferocious 6v6 PvP matches and bring glory to your faction!",
+      "image": "https://m.media-amazon.com/images/I/D1UbnhMVapL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -408,6 +465,44 @@
       ]
     },
     {
+      "id": "prime-catan",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "CATAN",
+      "slug": "catan",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCQCLM4?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "CATAN journeys from the tabletop to your TV screen! Build settlements, gather resources and navigate trade proposals from your friends and family.Become the most successful settler on the uninhabited island of Catan!HOW TO PLAY CATAN:1. On your turn, roll the dice. The number you roll will determine whether the numbered hexes produce resources – for you and all other players, depending on where you all have settlements and cities built. 2. If you roll a 7, the robber moves! You get to steal a resource from another player. The robber also steals half of the resources of any player who owns more than seven resources. You then move the robber to a hex, which will not generate resources while the robber is there. 3. On your turn, you can decide whether to trade resources with the supply or with other players.4. If you have gathered the right resources, it’s time to build! You can build roads, settlements and cities – or buy development cards with different effects.5. Whoever reaches 10 points first wins!FEATURES● THE WORLD-FAMOUS BOARD GAME ON AMAZON LUNA – Explore the beautifully rendered island from the comfort of your living room. ● BUILD ON THE ISLAND OF CATAN – Whether you’re an experienced player or new to the game, this is the perfect way to play CATAN!● TRADE WITH FRIENDS AND FAMILY – Negotiate and trade with friends and family, and make your feelings known to all with on-screen reactions!● TOP THE LOCAL LEADERBOARDS – Use local leaderboards to track the scores of your friends and family and declare the ultimate CATAN player!Gather around and get ready to play CATAN!",
+      "image": "https://m.media-amazon.com/images/I/D1SiPafWPRL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-azul",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Azul",
+      "slug": "azul",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCRC4N8?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Azul is the modern board-game sensation that sold over 4.5 million copies worldwide—and now, you can play it right here on your TV, exclusively on Amazon Luna! Create beautiful tile walls, complete rows, and score points to prove you are the most skilled craftsman in the world.Get to the top of your local leaderboard in Azul on Amazon Luna!HOW TO PLAY AZUL:1. When your turn starts, you can take ALL tiles of ONE color from a Factory display. The rest of the tiles in that display are moved to the center.2. You can also choose to take ALL tiles of ONE color from the center. If you’re the first player to do so this round, the starting player marker is added to your floor line, where it is worth negative points. But you’ll go first next round!3. Place all of the tiles chosen into ONE pattern line (or into the floor line). Each pattern line may only contain ONE color.4. The round ends when all available tiles have been taken.5. From top to bottom, one tile from each completed pattern line is moved to its matching place on the wall, where it scores. The other tiles on that line are discarded.6. Tiles on incomplete lines remain for the next round. Try to complete pattern lines!7. The game ends when a player completes a full row on their wall, and the player with the most points wins!FEATURESTHE AWARD-WINNING BOARD GAME ON AMAZON LUNA – Stunning visuals meet intense strategy in Azul, the critically acclaimed tile-drafting board game.BECOME A WORLD-CLASS ARTIST – Challenge your friends and family as you decorate the palace walls with beautifully designed azulejos.SCORING SORTED FOR YOU – Azul takes care of calculating your score and bonus points, so you can focus on building your wall!SATISFYING AND REWARDING – Careful pattern-making meets deeply competitive gameplay in Azul!Azul is a uniquely tranquil-yet-tactical game—play together today!",
+      "image": "https://m.media-amazon.com/images/I/D1diyp-goUL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
       "id": "prime-disney-epic-mickey-rebrushed",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -446,6 +541,25 @@
       ]
     },
     {
+      "id": "prime-dog-man-bark-in-action",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Dog Man: Bark in Action",
+      "slug": "dog-man-bark-in-action",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCM8NJP?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Join Dog Man and his Supa Buddies for a supa-new adventure! A comic-book style game packed with action, humor, boss fights, and ability-granting gadgets. Play as 10 different characters from the comics, each with unique powers. A hero is needed! Dr. Scum has set up Hypno Screens around the city, mind-controlling the innocent townsfolk. Now it’s up to Dog Man - part Dog, part Man- to fight back against Dr. Scum and all his minions. Defeat Dr. Scum, save your friends, and rescue the city! A game based on the wonderful Dog Man comic books by artist Dav Pilkey, also known for Captain Underpants. Bark in Action Features: Work Together with the Supa Buddies Switch between Dog Man and his Supa Buddies: Dog Man, Li'l Petey, 80HD. Each has their own special abilities, to overcome obstacles and defeat Dr. Scum. Phone in Friends to help you, like Commander Cupcake or Chief, for a total of 10 playable characters! Explore 60 Action Packed Levels Explore iconic locations from the Dog Man universe, such as the Cat Jail and Robo-Time Industries. Beat the clock in the Time Challenges, and discover the Mystery Levels full of surprises! Play Solo or with a Friend Double the action by having a second player join with unique special abilities. Couch co-op the whole family can enjoy! Discover Unlockable Outfits and Supa Gadgets Collect sprockets to unlock crazy Gadgets. Collect yarn to craft cool new outfits like the Scarlet Shredder, Cat Kid and much more! Stand up to Villains Use each character's signature fighting move to take down Dr. Scum's minions and the Supa-Bad-Guy himself. Use clever teamwork to beat bosses!",
+      "image": "https://m.media-amazon.com/images/I/D1RjJazXA9L._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
       "id": "prime-the-man-with-the-bag-naughty-or-nice",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -455,6 +569,25 @@
       "seller": "Prime Gaming",
       "description": "You’ve never spoken to Santa like this before! Welcome to the new AI driven video game, The Man with the Bag – Naughty or Nice starring Arnold Schwarzenegger as Santa.Santa’s lost the Naughty or Nice list! You think that you belong on the Nice list? Prove it! You’re going to need to convince Santa that you are deserving, but that’s not going to be easy, he’s no push over. Come up with your most compelling stories, good deeds and acts of kindness and tell him yourself. Santa has a gift for you in his bag. However, you’re going to have to guess what it is. You only have 20 questions to figure it out. Ask good questions, listen closely and make good choices to find out what Santa has in store for you.Jump into a conversation directly with Santa via your phone’s mic as he responds to your comments and you respond to his questions. No two play sessions are ever the same.Hurry and get yourself on the nice list before it’s too late. Soon Santa will have to get to the sleigh! Play the Game, Watch the Movie!Gameplay Modes: • Naughty or Nice:Now’s your chance to convince Santa that you belong on the nice list and deserve that gift you’ve been dreaming about all year long. It won’t be easy though. This Santa is one tough customer when it comes to getting on the nice list. Get creative and support your argument with good deeds and solid facts or else Santa will see through it like tinsel on the tree. • What’s in the Bag: You’ll get to ask Santa-Arnold up to 20 questions that he will respond to by giving you hints and directions to help you in your quest to figure out what gift he has for you in that magic bag of his. With upwards of a thousand potential gifts, you’ll have to ask good questions and listen closely to the answers in order to guess right.Software © 2026 Amazon.com Services LLC. Amazon, Amazon Game Studios, and related marks are trademarks of Amazon.com Services LLC or its affiliates. All rights reserved. THE MAN WITH THE BAG and all related characters and elements, and all other elements of the game © 2026 Amazon Content Services LLC.• Terms of Use: www.amazon.com/help/ags/terms• Privacy: www.amazon.com/help/ags/privacy• Legal Notices: http://www.amazon.com/gp/help/customer/display.html?noded• Support Page: https://help.chronicles.amazongamestudios.com",
       "image": "https://m.media-amazon.com/images/I/C1g7U4gHeQL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-lego-star-wars-the-skywalker-saga",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "LEGO® Star Wars™: The Skywalker Saga",
+      "slug": "lego-star-wars-the-skywalker-saga",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCVC48K?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "The galaxy is yours in LEGO® Star Wars™: The Skywalker Saga. Experience memorable moments and nonstop action from all nine Skywalker saga films reimagined with signature LEGO humor. ● Explore the Trilogies in Any Order – Players will relive the epic story of all nine films in the Skywalker Saga, and it all starts with picking the trilogy of their choice to begin the journey.● Play as Iconic Heroes and Villains –More than 300 playable characters from throughout the galaxy. ● Discover Legendary Locales – Players can visit well known locales from their favorite Skywalker saga films. They can unlock and have the freedom to seamlessly travel to 23 planets as they play through the saga or explore and discover exciting quests. ● Command Powerful Vehicles – More than 100 vehicles from across the galaxy to command. Join dogfights and defeat capital ships like the Super Star Destroyer that can be boarded and explored. ● Immersive Player Experiences – String attacks together to form combo chains and fend off oncoming attacks. New blaster controls and mechanics allow players to aim with precision, or utilize the skills of a Jedi by wielding a lightsaber and using the power of The Force. ● Upgradable Character Abilities – Exploration rewards players as they uncover Kyber Bricks which unlock new features and upgraded abilities across a range of character classes, including Jedi, Hero, Dark Side, Villain, Scavenger, Scoundrel, Bounty Hunter, Astromech Droid, and Protocol Droid.",
+      "image": "https://m.media-amazon.com/images/I/C1d5vxHonYL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -484,136 +617,41 @@
       ]
     },
     {
-      "id": "prime-star-wars-outlaws",
+      "id": "prime-warhammer-40-000-space-marine-master-crafted-edition",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "Star Wars Outlaws",
-      "slug": "star-wars-outlaws",
-      "storeUrl": "https://luna.amazon.com/detail/B0DDMXR2WZ?ref=pghq&r=web&autoplay=1",
+      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+      "slug": "warhammer-40-000-space-marine-master-crafted-edition",
+      "storeUrl": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
       "seller": "Prime Gaming",
-      "description": "Experience the first-ever open world Star Wars™ action-adventure game and explore distinct locations across the galaxy, both iconic and new. Risk it all as scoundrel Kay Vess, seeking freedom and the means to start a new life. Fight, steal, and outwit your way through the galaxy’s crime syndicates as you join the galaxy’s most wanted.If you’re willing to take the risk, the galaxy is full of opportunity.DISCOVER A GALAXY OF OPPORTUNITYExplore distinct locations with bustling cities and cantinas. Race across sprawling outdoor landscapes on your speeder. Each location brings new adventures, unique challenges, and enticing rewards if you’re willing to take the risk.EXPERIENCE AN ORIGINAL SCOUNDREL STORYLive the high-stakes lifestyle of an outlaw. Turn any situation to your advantage with Nix by your side: fight with your blaster, overcome enemies with stealth and gadgets, or find the right moments to distract enemies and gain the upper hand.EMBARK ON HIGH-STAKES MISSIONSTake on high-risk, high-reward missions from the galaxy’s crime syndicates. Steal valuable goods, infiltrate secret locations, and outwit enemies as one of the galaxy’s most wanted. Every choice you make influences your ever-changing reputation.JUMP INTO THE PILOT SEATPilot your ship, the Trailblazer, as you engage in thrilling dogfights with the Empire and other foes. Find the right opportunities to chase, evade, and attack to get the upper hand.Offer, content, and dates subject to change.",
-      "image": "https://m.media-amazon.com/images/I/D1zjA8h4SXL._SX960_QL65_FMwebp_.png",
+      "description": "In Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world.Improvements4k ResolutionImproved character modelsModernised control scheme + interface overhaulRemastered audioWarhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLCChaos Unleashed Map PackDreadnought Assault DLCIron Hand Veteran Chapter Pack DLCDeath Guard Champion Chapter Pack DLCGolden Relic BolterGolden Relic ChainswordPower SwordBlood Angels Veteran Armour SetSalamanders Veteran Armour SetAlpha Legion Champion Armour SetLegion of the Damned Armour SetEmperor's Elite PackTraitor Legions PackForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality",
+      "image": "https://m.media-amazon.com/images/I/91bVx5NcCgL._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
       "offerStart": null,
       "offerEnd": null,
       "platforms": [
-        "Amazon Luna"
+        "Epic Games"
       ]
     },
     {
-      "id": "prime-assassin-s-creed-valhalla",
+      "id": "prime-bloodshed",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "Assassin's Creed Valhalla",
-      "slug": "assassin-s-creed-valhalla",
-      "storeUrl": "https://luna.amazon.com/detail/B08N3ZPQRB?ref=pghq&r=web&autoplay=1",
+      "title": "Bloodshed",
+      "slug": "bloodshed",
+      "storeUrl": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
       "seller": "Prime Gaming",
-      "description": "BUILD YOUR OWN VIKING LEGENDBecome Eivor, a mighty Viking raider, and lead your clan. Advanced RPG mechanics allow you to influence the world around you. With every choice you make, from political alliances and combat strategy, to dialogue and gear progression, carve your path to glory!EXPLORE A DARK AGE WORLDSail from Norway’s icy coasts to England’s lush kingdoms. Roam a vast open world, hunt legendary beasts, and lay bare the secrets of a fractured land.EXPERIENCE VISCERAL COMBATUnleash the ruthless fighting style of a Viking warrior and dual wield axes, swords, or even shields against fierce, relentless foes. Choose your tactics and dismember opponents in close-quarters combat, riddle them with arrows, or assassinate them with your Hidden Blade.GROW YOUR SETTLEMENTConstruct and upgrade buildings that allow for deep customization, including a barracks, a smithy, a tattoo parlor, and more. Recruit new members to your clan and personalize your Viking experience.",
-      "image": "https://m.media-amazon.com/images/I/D1zNaxUezDL._SX960_QL65_FMwebp_.png",
+      "description": "Bloodshed is an exhilarating fusion of Roguelite elements merged with retro-styled visuals and first-person “Survivors-like” frenetic combat action: Face endless waves of undead foes, collect experience points, and upgrade your skills and weapons in a battle to survive the night. Even after death, you keep your hard-earned money which can be exchanged for persistent improvements and unlockable content, allowing you to progress further while adding depth to the overall gameplay.",
+      "image": "https://m.media-amazon.com/images/I/C1CGw3fLe+L._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
       "offerStart": null,
       "offerEnd": null,
       "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-avatar-frontiers-of-pandora",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Avatar: Frontiers of Pandora",
-      "slug": "avatar-frontiers-of-pandora",
-      "storeUrl": "https://luna.amazon.com/detail/B0CPB9QQBN?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Avatar: Frontiers of Pandora™ is a third and first-person action-adventure game set in the Western Frontier. Abducted by the RDA, you, a Na’vi, were molded to serve their purpose. Fifteen years later, you are free, but find yourself a stranger in your birthplace. Reconnect with your lost heritage and discover what it truly means to be Na'vi as you join other clans to protect Pandora.EXPLORE A WORLD OF WONDER AND DANGERExperience the epic wonders of the Western Frontier, a never-before-seen continent of Pandora. Journey through beautiful yet unpredictable open world regions, where lowering your guard can lead to deadly mistakes.BECOME NA’VIHarness your incredible strength and agility while customizing your character, crafting new gear, and upgrading skills and weapons to fit your playstyle.SOAR THE SKIESBond with your own personal banshee that will give you an edge in aerial combat and can be used for traveling across the vast Western Frontier.MASTER MULTIPLE COMBAT STYLESFight off the dangers of Pandora as you embrace the precision of traditional Na’vi weapons, including your bow and spear-thrower, or leverage your human training with more destructive weapons, such as an assault rifle or a shotgun.SHARE YOUR ADVENTURE IN FULL CAMPAIGN CO-OPPlay the full story campaign in single-player or with a friend online in two-player co-op.",
-      "image": "https://m.media-amazon.com/images/I/D19W9nab1ML._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-sonic-x-shadow-generations",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "SONIC X SHADOW GENERATIONS",
-      "slug": "sonic-x-shadow-generations",
-      "storeUrl": "https://luna.amazon.com/detail/B0HLNB1ZCJ?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Shadow the Hedgehog is back with Classic and Modern Sonic in SONIC X SHADOW GENERATIONS,an all-new collection featuring two unique experiences!When a mysterious creature creates time holes in their universe,Sonic and Shadow each set out on a high-speed action adventure!By using this product, you agree to this EULA: https://games.sega.com/eula/",
-      "image": "https://m.media-amazon.com/images/I/D1NsbAs41+L._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-star-wars-galactic-racer-",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "STAR WARS: Galactic Racer™",
-      "slug": "star-wars-galactic-racer-",
-      "storeUrl": "https://luna.amazon.com/detail/B0HLN4GG5K?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "STAR WARS​​: Galactic Racer™ is a ​​runs-based​​, high-stakes reinvention of racing born in the lawless Outer Rim of the ​​STAR WARS​​™​​ galaxy.​​​​The Empire’s grip on the galaxy has finally broken, and with its fall comes a new obsession: speed. As the New Republic struggles to rebuild, gambling, entertainment, and glory fuel a booming underground. Out of this chaos, the Galactic League is born: an unsanctioned racing circuit where syndicates sponsor pilots, fortunes are won and lost in seconds, and only the bold survive. No Force. No prophecy. Just skill, strategy, and the will to rise.Immerse yourself in the full single-player STAR WARS: Galactic Racer experience spanning Campaign, Scenarios, and Arcade modes. Cross-platform multiplayer coming soon.COMPETE IN HIGH-STAKES RACES WHERE EVERY RUN IS UNIQUESlam, shunt, and takedown rivals across varied circuits where no two runs play the same. The greater the risk, the greater the reward.SURVIVE A DANGEROUS UNDERGROUND SPORTJoin the Galactic League - an unsanctioned racing circuit born in the lawless Outer Rim. Become Shade, a lone racer chasing revenge and glory.BUILD AND CUSTOMIZE YOUR CRAFTPilot different classes of repulsorcraft each with distinct physics and playstyles. Build a ride that showcases your style and gives you a competitive edge.",
-      "image": "https://m.media-amazon.com/images/I/D1q565GghGL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-marbles-on-stream",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Marbles On Stream",
-      "slug": "marbles-on-stream",
-      "storeUrl": "https://luna.amazon.com/detail/B0HPX7NT7F?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Your marble. Your community. Your next adventure.Marbles on Stream brings physics-driven racing, chaotic battles, cooperative adventures, and creative challenges together in one free-to-play game.Host games with your viewers, join races through Twitch chat with !play, run your own simulations, or explore experiences built for solo play and friends. Whether you’re chasing a podium, surviving together, restoring a collection, or building the next community favorite, there’s always another reason to roll.- Race for the podium. Enjoy physics-driven races across studio-built and community-created tracks. Take on Laps or assemble a Grand Prix, where points across multiple races decide the champions.- Survive Marble Royale. Watch marbles clash in unpredictable battles filled with hazards, powerful attacks, and dramatic eliminations. Cheer yours on as the arena narrows toward a last-marble-standing showdown.- Face the horde in Wave Fighter — Beta. Bring your viewers together for cooperative survival against zombie waves and bosses. Build an army with different classes, strengthen it with upgrades and boons, and discover which combinations can carry your community through the fight.- Take control in Tilted. The host tilts the board to guide marbles through obstacles and increasingly difficult levels. Keep your community rolling, rescue a run from disaster, and see how far you can go.- Restore the Hall of Marbles — Alpha. Explore galleries and gardens in a first-person restoration adventure. Find scattered marbles, assemble evolving skins, and return collections to their displays. Play solo or team up with up to three friends through Steam co-op, earning progression and upgrading your curator’s skills.- Chase the high score in Bloop. Run community tournaments with configurable sessions, leaderboards, and a broadcast overlay. Save your competition and continue the action later.- Build and share your imagination. Create and upload race tracks with Map Builder. Design custom boards, tiles, and moving obstacles in Tilted Sandbox, then share your challenges and put your community to the test.- Make your marble yours. Collect and combine skins, shapes, accessories, effects, pins, and player cards. Explore evolving cosmetics, complete missions, and compete for seasonal rankings and rewards in supported modes.Make every session a show. Automatic race cameras and cinematic controls help you follow the action, while Render Studio lets you create images and videos of your favorite marble looks.Bring your viewers. Gather your friends. Let’s roll!",
-      "image": "https://m.media-amazon.com/images/I/B19Fl9WWBcL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-police-simulator-patrol-officers",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Police Simulator: Patrol Officers",
-      "slug": "police-simulator-patrol-officers",
-      "storeUrl": "https://luna.amazon.com/detail/B0HPVN613X?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Welcome to Brighton! Join the police force of this fictitious American city and experience the day to day life of a Police Officer. Start with citing violations and giving out parking tickets, then work your way towards shouldering more responsibilities. Be part of the community of Brighton, get to know your neighborhood and handle daily police work to fight crime during your shift. Always be tough, but fair: respect the law and gain more experience to unlock more neighborhoods, districts and duties. POLICE SIMULATOR: PATROL OFFICERS includes a dynamic traffic system that organically creates the traffic flow and car accidents, as well as emergency situations that can randomly pop up during your shift. Be ready to react at a moment’s notice! In the Open World of Brighton you will be able to choose neighborhoods for your patrols and make sure to keep them safe. Patrol through three unique districts with several neighborhoods each. Every single one has a distinct flair, from the high rises of Downtown to the historical buildings of Brickston. With progression and unlocking new districts, additional duties will also be revealed. Start with ticketing duty and finding wrongfully parked cars, but be prepared to take care of accidents that may happen right in front of your eyes. In a living and breathing city, many different duties may be encountered. Stop drug deals taking place in the local park, or chase graffiti sprayers illegally tagging walls. Be prepared for anything - even if it is just a car blocking a bus stop. Every duty is your responsibility. With the Intuition System your police officer will be able to pick up important clues during witness interrogations that could lead you to resolve situations the right way, so make sure you pay attention to everything being said and done. POLICE SIMULATOR: PATROL OFFICERS offers a Simulation mode for experienced players looking for the most authentic experience, as well as a casual mode for those looking for a more relaxing patrol in the streets of Brighton. Traffic system that organically creates accidents, speeding vehicles, traffic jams and other traffic violations like crossing a red light and moreThree districts with several neighborhoods, each with their own unique flair Various duties ranging from car accidents, parking regulations, emergency callouts, to finding drug dealers or graffiti sprayers Progression to unlock districts, cars and modes (Standard and Open Patrol)Unlock and drive up-to 3 different cars: the Cruiser, Panther Z and Gladiator Police VehiclesCasual and Simulation game modesIntuition System",
-      "image": "https://m.media-amazon.com/images/I/D1YQlvOKGeL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
+        "Epic Games"
       ]
     },
     {
