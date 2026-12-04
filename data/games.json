@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T20:43:05.140Z",
+  "fetchedAt": "2026-12-04T16:48:48.919Z",
   "totalFree": 32,
   "totalUpcoming": 6,
   "games": [
@@ -150,7 +150,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-02T15:59:44.655Z",
-      "offerEnd": "2026-12-05T14:00:59.621Z",
+      "offerEnd": "2026-12-05T14:01:00.116Z",
       "platforms": [
         "PC"
       ]
@@ -216,6 +216,25 @@
         "PS4"
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+      "id": "prime-clem",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "CLeM",
+      "slug": "clem",
+      "storeUrl": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
+      "seller": "Prime Gaming",
+      "description": "Experience a dark adventure full of mysteryYou awaken in a cold, dimly lit room, your senses slowly adjusting to the surroundings that, oddly, feel familiar. A strange sensation lingers in you, reminding you that something is not quite right. As you find your bearings, your attention is drawn to a peculiar item on the ground. A notebook labeled \"CLeM\" lies before you. As you delve into its pages, covered with intricate sketches of insects accompanied by vague symbols, you find a note containing a cryptic message: “Bring me BEAUTY.” Lost in deciphering the contents, a voice interrupts your focus.Solve puzzles and find your wayPuzzles intertwine with exploration, weaving a unique narrative experience we call “Puzzlevania” with a shadowy story to unravel and countless challenges to overcome.Craft enchanted toys and uncover secretsCraft magic toys to unveil hidden secrets, access unreachable spots, and reclaim items from the past as you uncover new revelations in familiar spaces.Discover a cute and dark worldInvestigate a seemingly desolate house accompanied only by an obscure voice and a notebook full of annotations and drawings on alchemy, insects, and other creepy crawlies.Embrace your destiny\nChoose your fate in this dark story of manipulation, pride, forgiveness, and redemption.Features:A new genre, “Puzzlevania,” intertwines puzzles and exploration. Discover hidden secrets in each room as you delve deeper into the mysteries with every crafted magical toy.Unique and beautiful art style with hand-drawn elements.2D graphics with 3D environmental navigation.Challenging and diverse puzzles to solve.An enigmatic story with a dark turn.",
+      "image": "https://m.media-amazon.com/images/I/81KQJYEeUfL._SX1600_._AGmerlin_._FMwebp_.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Epic Games"
+      ]
     },
     {
       "id": "prime-jurassic-world-evolution-2",
@@ -351,15 +370,15 @@
       ]
     },
     {
-      "id": "prime-mouse-p-i-for-hire",
+      "id": "prime-warhammer-40-000-space-marine-2",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "MOUSE: P.I. For Hire",
-      "slug": "mouse-p-i-for-hire",
-      "storeUrl": "https://luna.amazon.com/detail/B0HTCSHWGM?ref=pghq&r=web&autoplay=1",
+      "title": "Warhammer 40,000: Space Marine 2",
+      "slug": "warhammer-40-000-space-marine-2",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCV3TN7?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "MOUSE: P.I. For Hire is an action-packed first-person shooter that draws inspiration from the classic cartoons of the 1930s. Its black and white rubber hose visuals are drawn by hand, frame by frame, delivering a striking vintage aesthetic. Unravel layers of corruption with a thrilling noir-fueled detective story, lively environments to explore, an original big band jazz soundtrack, and a fully-loaded arsenal of cartoon weapons and devastating power-ups.",
-      "image": "https://m.media-amazon.com/images/I/C1keGZnHZzL._SX960_QL65_FMwebp_.png",
+      "description": "Your Craft is Death. Embody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors. Hold at bay the horrors of the galaxy in epic battles on far-flung planets with your deadly abilities and devastating weaponry. Uncover dark secrets to drive back the everlasting night and prove your ultimate loyalty to humanity. Crush the Tyranid swarms. Defend humanity.● Purge the relentless Tyranid swarms as legendary Space Marine Titus in a spectacular new campaign. Play solo or with up to 2 friends in 3 player co-op.● Enjoy intense, gory and fast-paced third-person action with hundreds of enemies on screen, from the creators of blockbuster co-op shooter World War Z.● Defend the Imperium as your own Space Marine in an endlessly brutal and replayable PvE missions up to 3 players featuring 7 classes, unlocking new skills and cosmetics.● Wage eternal war on your enemies in ferocious 6v6 PvP matches and bring glory to your faction!",
+      "image": "https://m.media-amazon.com/images/I/D1UbnhMVapL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -370,15 +389,15 @@
       ]
     },
     {
-      "id": "prime-adventure-time-pirates-of-the-enchiridion",
+      "id": "prime-catan",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "Adventure Time: Pirates of the Enchiridion",
-      "slug": "adventure-time-pirates-of-the-enchiridion",
-      "storeUrl": "https://luna.amazon.com/detail/B09HRDYHLJ?ref=pghq&r=web&autoplay=1",
+      "title": "CATAN",
+      "slug": "catan",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCQCLM4?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "Ahoy! The Land of Ooo is underwater and it’s up to Finn and Jake to find out why. Join our heroes as they explore the high seas, search for hidden clues, interrogate shady suspects and fight pirates to solve the mystery and save their waterlogged world!Key Features:• Explore the Land of Ooo freely, discover secrets and collect loot with playable fan-favourite characters, Finn, Jake, BMO and Marceline.• Set sail across the high seas between kingdoms and venture into uncharted territories to figure out what’s going on.• Upgrade your heroes, use items, spells, potions and unique ultimate hero abilities to battle bad guys in fast-paced tactical combat.• An all new Adventure Time story, voiced by the series cast.",
-      "image": "https://m.media-amazon.com/images/I/B12vF1AytES._SX960_QL65_FMwebp_.png",
+      "description": "CATAN journeys from the tabletop to your TV screen! Build settlements, gather resources and navigate trade proposals from your friends and family.Become the most successful settler on the uninhabited island of Catan!HOW TO PLAY CATAN:1. On your turn, roll the dice. The number you roll will determine whether the numbered hexes produce resources – for you and all other players, depending on where you all have settlements and cities built. 2. If you roll a 7, the robber moves! You get to steal a resource from another player. The robber also steals half of the resources of any player who owns more than seven resources. You then move the robber to a hex, which will not generate resources while the robber is there. 3. On your turn, you can decide whether to trade resources with the supply or with other players.4. If you have gathered the right resources, it’s time to build! You can build roads, settlements and cities – or buy development cards with different effects.5. Whoever reaches 10 points first wins!FEATURES● THE WORLD-FAMOUS BOARD GAME ON AMAZON LUNA – Explore the beautifully rendered island from the comfort of your living room. ● BUILD ON THE ISLAND OF CATAN – Whether you’re an experienced player or new to the game, this is the perfect way to play CATAN!● TRADE WITH FRIENDS AND FAMILY – Negotiate and trade with friends and family, and make your feelings known to all with on-screen reactions!● TOP THE LOCAL LEADERBOARDS – Use local leaderboards to track the scores of your friends and family and declare the ultimate CATAN player!Gather around and get ready to play CATAN!",
+      "image": "https://m.media-amazon.com/images/I/D1SiPafWPRL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -408,15 +427,15 @@
       ]
     },
     {
-      "id": "prime-warhammer-40-000-space-marine-2",
+      "id": "prime-lego-star-wars-the-skywalker-saga",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "Warhammer 40,000: Space Marine 2",
-      "slug": "warhammer-40-000-space-marine-2",
-      "storeUrl": "https://luna.amazon.com/detail/B0HTCV3TN7?ref=pghq&r=web&autoplay=1",
+      "title": "LEGO® Star Wars™: The Skywalker Saga",
+      "slug": "lego-star-wars-the-skywalker-saga",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCVC48K?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "Your Craft is Death. Embody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors. Hold at bay the horrors of the galaxy in epic battles on far-flung planets with your deadly abilities and devastating weaponry. Uncover dark secrets to drive back the everlasting night and prove your ultimate loyalty to humanity. Crush the Tyranid swarms. Defend humanity.● Purge the relentless Tyranid swarms as legendary Space Marine Titus in a spectacular new campaign. Play solo or with up to 2 friends in 3 player co-op.● Enjoy intense, gory and fast-paced third-person action with hundreds of enemies on screen, from the creators of blockbuster co-op shooter World War Z.● Defend the Imperium as your own Space Marine in an endlessly brutal and replayable PvE missions up to 3 players featuring 7 classes, unlocking new skills and cosmetics.● Wage eternal war on your enemies in ferocious 6v6 PvP matches and bring glory to your faction!",
-      "image": "https://m.media-amazon.com/images/I/D1UbnhMVapL._SX960_QL65_FMwebp_.png",
+      "description": "The galaxy is yours in LEGO® Star Wars™: The Skywalker Saga. Experience memorable moments and nonstop action from all nine Skywalker saga films reimagined with signature LEGO humor. ● Explore the Trilogies in Any Order – Players will relive the epic story of all nine films in the Skywalker Saga, and it all starts with picking the trilogy of their choice to begin the journey.● Play as Iconic Heroes and Villains –More than 300 playable characters from throughout the galaxy. ● Discover Legendary Locales – Players can visit well known locales from their favorite Skywalker saga films. They can unlock and have the freedom to seamlessly travel to 23 planets as they play through the saga or explore and discover exciting quests. ● Command Powerful Vehicles – More than 100 vehicles from across the galaxy to command. Join dogfights and defeat capital ships like the Super Star Destroyer that can be boarded and explored. ● Immersive Player Experiences – String attacks together to form combo chains and fend off oncoming attacks. New blaster controls and mechanics allow players to aim with precision, or utilize the skills of a Jedi by wielding a lightsaber and using the power of The Force. ● Upgradable Character Abilities – Exploration rewards players as they uncover Kyber Bricks which unlock new features and upgraded abilities across a range of character classes, including Jedi, Hero, Dark Side, Villain, Scavenger, Scoundrel, Bounty Hunter, Astromech Droid, and Protocol Droid.",
+      "image": "https://m.media-amazon.com/images/I/C1d5vxHonYL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -465,72 +484,15 @@
       ]
     },
     {
-      "id": "prime-catan",
+      "id": "prime-mouse-p-i-for-hire",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "CATAN",
-      "slug": "catan",
-      "storeUrl": "https://luna.amazon.com/detail/B0HTCQCLM4?ref=pghq&r=web&autoplay=1",
+      "title": "MOUSE: P.I. For Hire",
+      "slug": "mouse-p-i-for-hire",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCSHWGM?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "CATAN journeys from the tabletop to your TV screen! Build settlements, gather resources and navigate trade proposals from your friends and family.Become the most successful settler on the uninhabited island of Catan!HOW TO PLAY CATAN:1. On your turn, roll the dice. The number you roll will determine whether the numbered hexes produce resources – for you and all other players, depending on where you all have settlements and cities built. 2. If you roll a 7, the robber moves! You get to steal a resource from another player. The robber also steals half of the resources of any player who owns more than seven resources. You then move the robber to a hex, which will not generate resources while the robber is there. 3. On your turn, you can decide whether to trade resources with the supply or with other players.4. If you have gathered the right resources, it’s time to build! You can build roads, settlements and cities – or buy development cards with different effects.5. Whoever reaches 10 points first wins!FEATURES● THE WORLD-FAMOUS BOARD GAME ON AMAZON LUNA – Explore the beautifully rendered island from the comfort of your living room. ● BUILD ON THE ISLAND OF CATAN – Whether you’re an experienced player or new to the game, this is the perfect way to play CATAN!● TRADE WITH FRIENDS AND FAMILY – Negotiate and trade with friends and family, and make your feelings known to all with on-screen reactions!● TOP THE LOCAL LEADERBOARDS – Use local leaderboards to track the scores of your friends and family and declare the ultimate CATAN player!Gather around and get ready to play CATAN!",
-      "image": "https://m.media-amazon.com/images/I/D1SiPafWPRL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-azul",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Azul",
-      "slug": "azul",
-      "storeUrl": "https://luna.amazon.com/detail/B0HTCRC4N8?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Azul is the modern board-game sensation that sold over 4.5 million copies worldwide—and now, you can play it right here on your TV, exclusively on Amazon Luna! Create beautiful tile walls, complete rows, and score points to prove you are the most skilled craftsman in the world.Get to the top of your local leaderboard in Azul on Amazon Luna!HOW TO PLAY AZUL:1. When your turn starts, you can take ALL tiles of ONE color from a Factory display. The rest of the tiles in that display are moved to the center.2. You can also choose to take ALL tiles of ONE color from the center. If you’re the first player to do so this round, the starting player marker is added to your floor line, where it is worth negative points. But you’ll go first next round!3. Place all of the tiles chosen into ONE pattern line (or into the floor line). Each pattern line may only contain ONE color.4. The round ends when all available tiles have been taken.5. From top to bottom, one tile from each completed pattern line is moved to its matching place on the wall, where it scores. The other tiles on that line are discarded.6. Tiles on incomplete lines remain for the next round. Try to complete pattern lines!7. The game ends when a player completes a full row on their wall, and the player with the most points wins!FEATURESTHE AWARD-WINNING BOARD GAME ON AMAZON LUNA – Stunning visuals meet intense strategy in Azul, the critically acclaimed tile-drafting board game.BECOME A WORLD-CLASS ARTIST – Challenge your friends and family as you decorate the palace walls with beautifully designed azulejos.SCORING SORTED FOR YOU – Azul takes care of calculating your score and bonus points, so you can focus on building your wall!SATISFYING AND REWARDING – Careful pattern-making meets deeply competitive gameplay in Azul!Azul is a uniquely tranquil-yet-tactical game—play together today!",
-      "image": "https://m.media-amazon.com/images/I/D1diyp-goUL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-disney-epic-mickey-rebrushed",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Disney Epic Mickey: Rebrushed",
-      "slug": "disney-epic-mickey-rebrushed",
-      "storeUrl": "https://luna.amazon.com/detail/B0HPLXB8Z9?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Disney Epic Mickey: Rebrushed brings the magic of Disney to life in a vibrant 3D platformer. This beautiful remake sends Mickey Mouse on an epic journey through Wasteland, a realm of forgotten Disney characters. As Mickey, you will dive into a fantastical world and, armed with paint and thinner, shape your adventure and the fate of this alternate world.Every stroke of your magic brush matters! Use paint to restore beauty and harmony or thinner to alter your environment and uncover hidden secrets. Your choices influence Mickey's destiny and change the outcome of this artistic odyssey. Will you become the epic hero Wasteland needs?Encounter various iconic characters like Oswald the Lucky Rabbit, Walt Disney’s first creation, as you travel between lands in Wasteland. Collect virtual Disney pins, tackle creative challenges, and uncover secrets, all while exploring classic platforming levels inspired by animated films and shorts.Originally envisioned by Warren Spector, reimagined by Purple Lamp, Disney Epic Mickey: Rebrushed employs state-of-the-art visuals and improved controls to breathe new life into a beloved classic. Experience new movement skills for Mickey, such as dash, ground pound and sprinting. The game’s compelling story makes it an unforgettable adventure for long-time fans and newcomers alike. Join Mickey Mouse and unravel the mysteries of Wasteland in this homage to Disney's legacy.",
-      "image": "https://m.media-amazon.com/images/I/D13p4TYBEfL._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
-      "id": "prime-sushi-go-party-",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Sushi Go Party!",
-      "slug": "sushi-go-party-",
-      "storeUrl": "https://luna.amazon.com/detail/B0HS5Q6ZR5?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "The digital adaptation of the award-winning card game, Sushi Go Party!Order up! Grab your favourite dishes and collect delicious combinations to score points. From tempting Tempura to satisfying Sashimi, every card brings new possibilities. Choose carefully, though: the dishes you pass could be just what your restaurant rivals need!Mix up the menu with a variety of sushi, sides and desserts, each with unique rules and ways to score. Add spicy Wasabi to your Nigiri, load up on Uramaki rolls, and keep an eye on what everyone else is collecting! Changing the menu brings fresh combinations and new strategies to the table.With colourful characters, simple rules and plenty of clever choices, Sushi Go Party! serves up culinary competition for newcomers and seasoned strategists alike. Whether you're crafting a clever combo or saving room for dessert, you'll be coming back for seconds!Have you got the appetite for victory?",
-      "image": "https://m.media-amazon.com/images/I/A14p7pE9lsL._SX960_QL65_FMwebp_.png",
+      "description": "MOUSE: P.I. For Hire is an action-packed first-person shooter that draws inspiration from the classic cartoons of the 1930s. Its black and white rubber hose visuals are drawn by hand, frame by frame, delivering a striking vintage aesthetic. Unravel layers of corruption with a thrilling noir-fueled detective story, lively environments to explore, an original big band jazz soundtrack, and a fully-loaded arsenal of cartoon weapons and devastating power-ups.",
+      "image": "https://m.media-amazon.com/images/I/C1keGZnHZzL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -560,15 +522,15 @@
       ]
     },
     {
-      "id": "prime-the-man-with-the-bag-naughty-or-nice",
+      "id": "prime-disney-epic-mickey-rebrushed",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "The Man with the Bag - Naughty or Nice",
-      "slug": "the-man-with-the-bag-naughty-or-nice",
-      "storeUrl": "https://luna.amazon.com/detail/B0HMTP59GQ?ref=pghq&r=web&autoplay=1",
+      "title": "Disney Epic Mickey: Rebrushed",
+      "slug": "disney-epic-mickey-rebrushed",
+      "storeUrl": "https://luna.amazon.com/detail/B0HPLXB8Z9?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "You’ve never spoken to Santa like this before! Welcome to the new AI driven video game, The Man with the Bag – Naughty or Nice starring Arnold Schwarzenegger as Santa.Santa’s lost the Naughty or Nice list! You think that you belong on the Nice list? Prove it! You’re going to need to convince Santa that you are deserving, but that’s not going to be easy, he’s no push over. Come up with your most compelling stories, good deeds and acts of kindness and tell him yourself. Santa has a gift for you in his bag. However, you’re going to have to guess what it is. You only have 20 questions to figure it out. Ask good questions, listen closely and make good choices to find out what Santa has in store for you.Jump into a conversation directly with Santa via your phone’s mic as he responds to your comments and you respond to his questions. No two play sessions are ever the same.Hurry and get yourself on the nice list before it’s too late. Soon Santa will have to get to the sleigh! Play the Game, Watch the Movie!Gameplay Modes: • Naughty or Nice:Now’s your chance to convince Santa that you belong on the nice list and deserve that gift you’ve been dreaming about all year long. It won’t be easy though. This Santa is one tough customer when it comes to getting on the nice list. Get creative and support your argument with good deeds and solid facts or else Santa will see through it like tinsel on the tree. • What’s in the Bag: You’ll get to ask Santa-Arnold up to 20 questions that he will respond to by giving you hints and directions to help you in your quest to figure out what gift he has for you in that magic bag of his. With upwards of a thousand potential gifts, you’ll have to ask good questions and listen closely to the answers in order to guess right.Software © 2026 Amazon.com Services LLC. Amazon, Amazon Game Studios, and related marks are trademarks of Amazon.com Services LLC or its affiliates. All rights reserved. THE MAN WITH THE BAG and all related characters and elements, and all other elements of the game © 2026 Amazon Content Services LLC.• Terms of Use: www.amazon.com/help/ags/terms• Privacy: www.amazon.com/help/ags/privacy• Legal Notices: http://www.amazon.com/gp/help/customer/display.html?noded• Support Page: https://help.chronicles.amazongamestudios.com",
-      "image": "https://m.media-amazon.com/images/I/C1g7U4gHeQL._SX960_QL65_FMwebp_.png",
+      "description": "Disney Epic Mickey: Rebrushed brings the magic of Disney to life in a vibrant 3D platformer. This beautiful remake sends Mickey Mouse on an epic journey through Wasteland, a realm of forgotten Disney characters. As Mickey, you will dive into a fantastical world and, armed with paint and thinner, shape your adventure and the fate of this alternate world.Every stroke of your magic brush matters! Use paint to restore beauty and harmony or thinner to alter your environment and uncover hidden secrets. Your choices influence Mickey's destiny and change the outcome of this artistic odyssey. Will you become the epic hero Wasteland needs?Encounter various iconic characters like Oswald the Lucky Rabbit, Walt Disney’s first creation, as you travel between lands in Wasteland. Collect virtual Disney pins, tackle creative challenges, and uncover secrets, all while exploring classic platforming levels inspired by animated films and shorts.Originally envisioned by Warren Spector, reimagined by Purple Lamp, Disney Epic Mickey: Rebrushed employs state-of-the-art visuals and improved controls to breathe new life into a beloved classic. Experience new movement skills for Mickey, such as dash, ground pound and sprinting. The game’s compelling story makes it an unforgettable adventure for long-time fans and newcomers alike. Join Mickey Mouse and unravel the mysteries of Wasteland in this homage to Disney's legacy.",
+      "image": "https://m.media-amazon.com/images/I/D13p4TYBEfL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -579,15 +541,72 @@
       ]
     },
     {
-      "id": "prime-lego-star-wars-the-skywalker-saga",
+      "id": "prime-azul",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "LEGO® Star Wars™: The Skywalker Saga",
-      "slug": "lego-star-wars-the-skywalker-saga",
-      "storeUrl": "https://luna.amazon.com/detail/B0HTCVC48K?ref=pghq&r=web&autoplay=1",
+      "title": "Azul",
+      "slug": "azul",
+      "storeUrl": "https://luna.amazon.com/detail/B0HTCRC4N8?ref=pghq&r=web&autoplay=1",
       "seller": "Prime Gaming",
-      "description": "The galaxy is yours in LEGO® Star Wars™: The Skywalker Saga. Experience memorable moments and nonstop action from all nine Skywalker saga films reimagined with signature LEGO humor. ● Explore the Trilogies in Any Order – Players will relive the epic story of all nine films in the Skywalker Saga, and it all starts with picking the trilogy of their choice to begin the journey.● Play as Iconic Heroes and Villains –More than 300 playable characters from throughout the galaxy. ● Discover Legendary Locales – Players can visit well known locales from their favorite Skywalker saga films. They can unlock and have the freedom to seamlessly travel to 23 planets as they play through the saga or explore and discover exciting quests. ● Command Powerful Vehicles – More than 100 vehicles from across the galaxy to command. Join dogfights and defeat capital ships like the Super Star Destroyer that can be boarded and explored. ● Immersive Player Experiences – String attacks together to form combo chains and fend off oncoming attacks. New blaster controls and mechanics allow players to aim with precision, or utilize the skills of a Jedi by wielding a lightsaber and using the power of The Force. ● Upgradable Character Abilities – Exploration rewards players as they uncover Kyber Bricks which unlock new features and upgraded abilities across a range of character classes, including Jedi, Hero, Dark Side, Villain, Scavenger, Scoundrel, Bounty Hunter, Astromech Droid, and Protocol Droid.",
-      "image": "https://m.media-amazon.com/images/I/C1d5vxHonYL._SX960_QL65_FMwebp_.png",
+      "description": "Azul is the modern board-game sensation that sold over 4.5 million copies worldwide—and now, you can play it right here on your TV, exclusively on Amazon Luna! Create beautiful tile walls, complete rows, and score points to prove you are the most skilled craftsman in the world.Get to the top of your local leaderboard in Azul on Amazon Luna!HOW TO PLAY AZUL:1. When your turn starts, you can take ALL tiles of ONE color from a Factory display. The rest of the tiles in that display are moved to the center.2. You can also choose to take ALL tiles of ONE color from the center. If you’re the first player to do so this round, the starting player marker is added to your floor line, where it is worth negative points. But you’ll go first next round!3. Place all of the tiles chosen into ONE pattern line (or into the floor line). Each pattern line may only contain ONE color.4. The round ends when all available tiles have been taken.5. From top to bottom, one tile from each completed pattern line is moved to its matching place on the wall, where it scores. The other tiles on that line are discarded.6. Tiles on incomplete lines remain for the next round. Try to complete pattern lines!7. The game ends when a player completes a full row on their wall, and the player with the most points wins!FEATURESTHE AWARD-WINNING BOARD GAME ON AMAZON LUNA – Stunning visuals meet intense strategy in Azul, the critically acclaimed tile-drafting board game.BECOME A WORLD-CLASS ARTIST – Challenge your friends and family as you decorate the palace walls with beautifully designed azulejos.SCORING SORTED FOR YOU – Azul takes care of calculating your score and bonus points, so you can focus on building your wall!SATISFYING AND REWARDING – Careful pattern-making meets deeply competitive gameplay in Azul!Azul is a uniquely tranquil-yet-tactical game—play together today!",
+      "image": "https://m.media-amazon.com/images/I/D1diyp-goUL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-sushi-go-party-",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Sushi Go Party!",
+      "slug": "sushi-go-party-",
+      "storeUrl": "https://luna.amazon.com/detail/B0HS5Q6ZR5?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "The digital adaptation of the award-winning card game, Sushi Go Party!Order up! Grab your favourite dishes and collect delicious combinations to score points. From tempting Tempura to satisfying Sashimi, every card brings new possibilities. Choose carefully, though: the dishes you pass could be just what your restaurant rivals need!Mix up the menu with a variety of sushi, sides and desserts, each with unique rules and ways to score. Add spicy Wasabi to your Nigiri, load up on Uramaki rolls, and keep an eye on what everyone else is collecting! Changing the menu brings fresh combinations and new strategies to the table.With colourful characters, simple rules and plenty of clever choices, Sushi Go Party! serves up culinary competition for newcomers and seasoned strategists alike. Whether you're crafting a clever combo or saving room for dessert, you'll be coming back for seconds!Have you got the appetite for victory?",
+      "image": "https://m.media-amazon.com/images/I/A14p7pE9lsL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-adventure-time-pirates-of-the-enchiridion",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Adventure Time: Pirates of the Enchiridion",
+      "slug": "adventure-time-pirates-of-the-enchiridion",
+      "storeUrl": "https://luna.amazon.com/detail/B09HRDYHLJ?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Ahoy! The Land of Ooo is underwater and it’s up to Finn and Jake to find out why. Join our heroes as they explore the high seas, search for hidden clues, interrogate shady suspects and fight pirates to solve the mystery and save their waterlogged world!Key Features:• Explore the Land of Ooo freely, discover secrets and collect loot with playable fan-favourite characters, Finn, Jake, BMO and Marceline.• Set sail across the high seas between kingdoms and venture into uncharted territories to figure out what’s going on.• Upgrade your heroes, use items, spells, potions and unique ultimate hero abilities to battle bad guys in fast-paced tactical combat.• An all new Adventure Time story, voiced by the series cast.",
+      "image": "https://m.media-amazon.com/images/I/B12vF1AytES._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-the-man-with-the-bag-naughty-or-nice",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "The Man with the Bag - Naughty or Nice",
+      "slug": "the-man-with-the-bag-naughty-or-nice",
+      "storeUrl": "https://luna.amazon.com/detail/B0HMTP59GQ?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "You’ve never spoken to Santa like this before! Welcome to the new AI driven video game, The Man with the Bag – Naughty or Nice starring Arnold Schwarzenegger as Santa.Santa’s lost the Naughty or Nice list! You think that you belong on the Nice list? Prove it! You’re going to need to convince Santa that you are deserving, but that’s not going to be easy, he’s no push over. Come up with your most compelling stories, good deeds and acts of kindness and tell him yourself. Santa has a gift for you in his bag. However, you’re going to have to guess what it is. You only have 20 questions to figure it out. Ask good questions, listen closely and make good choices to find out what Santa has in store for you.Jump into a conversation directly with Santa via your phone’s mic as he responds to your comments and you respond to his questions. No two play sessions are ever the same.Hurry and get yourself on the nice list before it’s too late. Soon Santa will have to get to the sleigh! Play the Game, Watch the Movie!Gameplay Modes: • Naughty or Nice:Now’s your chance to convince Santa that you belong on the nice list and deserve that gift you’ve been dreaming about all year long. It won’t be easy though. This Santa is one tough customer when it comes to getting on the nice list. Get creative and support your argument with good deeds and solid facts or else Santa will see through it like tinsel on the tree. • What’s in the Bag: You’ll get to ask Santa-Arnold up to 20 questions that he will respond to by giving you hints and directions to help you in your quest to figure out what gift he has for you in that magic bag of his. With upwards of a thousand potential gifts, you’ll have to ask good questions and listen closely to the answers in order to guess right.Software © 2026 Amazon.com Services LLC. Amazon, Amazon Game Studios, and related marks are trademarks of Amazon.com Services LLC or its affiliates. All rights reserved. THE MAN WITH THE BAG and all related characters and elements, and all other elements of the game © 2026 Amazon Content Services LLC.• Terms of Use: www.amazon.com/help/ags/terms• Privacy: www.amazon.com/help/ags/privacy• Legal Notices: http://www.amazon.com/gp/help/customer/display.html?noded• Support Page: https://help.chronicles.amazongamestudios.com",
+      "image": "https://m.media-amazon.com/images/I/C1g7U4gHeQL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -683,25 +702,6 @@
       "seller": "Prime Gaming",
       "description": "A unique experience full of savage combat and mystical adventures, inspired by the famous role-playing game.You are Cahal, a powerful Garou who chose to go into exile after losing control of his destructive rage. You can transform into a wolf and a Crinos, a huge ferocious beast. You must master the three forms and powers of human, wolf and Crinos to punish those who defile Gaia, Mother Earth. But your worst enemy is yourself: if you don't contain your rage, it can destroy you once again...Each form has its advantages: the wolf can sneak around undetected, Cahal as a human can interact with other people, and the Werewolf can unleash its rage to tear enemies apart. This rage is your greatest asset but also your weakness...On his quest for redemption and blood, Cahal plays a crucial role in the great war between the Garou and Endron, a powerful oil company that serves the Wyrm, a destructive spirit ravaging the planet.",
       "image": "https://m.media-amazon.com/images/I/B1mNZzOxLEL._SX1600_._AGmerlin_._FMwebp_.jpg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Epic Games"
-      ]
-    },
-    {
-      "id": "prime-clem",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "CLeM",
-      "slug": "clem",
-      "storeUrl": "https://luna.amazon.com/claims/clem-epic/dp/amzn1.pg.item.a5c7d537-4c60-4940-86b8-0d1c13db9163?g=s&ingress=amzn&ref_=SM_CLeM_S01_FGWP_CRWN",
-      "seller": "Prime Gaming",
-      "description": "Experience a dark adventure full of mysteryYou awaken in a cold, dimly lit room, your senses slowly adjusting to the surroundings that, oddly, feel familiar. A strange sensation lingers in you, reminding you that something is not quite right. As you find your bearings, your attention is drawn to a peculiar item on the ground. A notebook labeled \"CLeM\" lies before you. As you delve into its pages, covered with intricate sketches of insects accompanied by vague symbols, you find a note containing a cryptic message: “Bring me BEAUTY.” Lost in deciphering the contents, a voice interrupts your focus.Solve puzzles and find your wayPuzzles intertwine with exploration, weaving a unique narrative experience we call “Puzzlevania” with a shadowy story to unravel and countless challenges to overcome.Craft enchanted toys and uncover secretsCraft magic toys to unveil hidden secrets, access unreachable spots, and reclaim items from the past as you uncover new revelations in familiar spaces.Discover a cute and dark worldInvestigate a seemingly desolate house accompanied only by an obscure voice and a notebook full of annotations and drawings on alchemy, insects, and other creepy crawlies.Embrace your destiny\nChoose your fate in this dark story of manipulation, pride, forgiveness, and redemption.Features:A new genre, “Puzzlevania,” intertwines puzzles and exploration. Discover hidden secrets in each room as you delve deeper into the mysteries with every crafted magical toy.Unique and beautiful art style with hand-drawn elements.2D graphics with 3D environmental navigation.Challenging and diverse puzzles to solve.An enigmatic story with a dark turn.",
-      "image": "https://m.media-amazon.com/images/I/81KQJYEeUfL._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
