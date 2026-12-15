@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-14T09:10:10.718Z",
-  "totalFree": 30,
+  "fetchedAt": "2026-12-15T04:33:25.166Z",
+  "totalFree": 31,
   "totalUpcoming": 1,
   "games": [
     {
@@ -102,6 +102,25 @@
         "PS4"
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+      "id": "prime-arcadia-fallen",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Arcadia Fallen",
+      "slug": "arcadia-fallen",
+      "storeUrl": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN",
+      "seller": "Prime Gaming",
+      "description": "When a young alchemist apprentice is unwillingly bound to an illegal spirit, they suddenly find themselves tied up in a war between humanity and magic, and must join a group of unlikely heroes to escape their own doom, hopefully saving the world along the way.FeaturesVenture on a journey with no bad endings. Your decisions will never keep you from going on but may influence what you will have to endure before you reach your goal.Dialogue options with tone labels. You decide whether your character is shy, bold, or the type to make a joke of any situation.Whether you want to become a master of alchemy, engage in a romance, or discover the mysteries of the world; how you spend your time is up to you.Create your alchemist in your own image or play out a fantasy.You decide how traumatic events sculpt and grow your alchemist's personality. When faced with a tragedy, will you be benevolent, or will you be vengeful?Spend time with your companions to build a deep platonic relationship or engage in a romance (LGBTQ+ friendly).You decide how you want to romance someone.Use your alchemy skills to solve crises, assist your companions, and change the world around you.Take on powerful demons with your alchemy skills and the help of an ancient artifact.",
+      "image": "https://m.media-amazon.com/images/I/B1peHjIsVxL._SX1600_._AGmerlin_._FMwebp_.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Games App"
+      ]
     },
     {
       "id": "prime-werewolf-the-apocalypse-earthblood",
@@ -246,6 +265,25 @@
       "seller": "Prime Gaming",
       "description": "Your Craft is Death. Embody the superhuman skill and brutality of a Space Marine, the greatest of the Emperor’s warriors. Hold at bay the horrors of the galaxy in epic battles on far-flung planets with your deadly abilities and devastating weaponry. Uncover dark secrets to drive back the everlasting night and prove your ultimate loyalty to humanity. Crush the Tyranid swarms. Defend humanity.● Purge the relentless Tyranid swarms as legendary Space Marine Titus in a spectacular new campaign. Play solo or with up to 2 friends in 3 player co-op.● Enjoy intense, gory and fast-paced third-person action with hundreds of enemies on screen, from the creators of blockbuster co-op shooter World War Z.● Defend the Imperium as your own Space Marine in an endlessly brutal and replayable PvE missions up to 3 players featuring 7 classes, unlocking new skills and cosmetics.● Wage eternal war on your enemies in ferocious 6v6 PvP matches and bring glory to your faction!",
       "image": "https://m.media-amazon.com/images/I/D1UbnhMVapL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
+      "id": "prime-007-first-light",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "007 First Light",
+      "slug": "007-first-light",
+      "storeUrl": "https://luna.amazon.com/detail/B0HV5P4F86?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "Follow James Bond as a young, resourceful and sometimes reckless recruit in MI6's training program, and discover an origin story of the world’s most famous spy.After a heroic act, young Naval air crewman James Bond is offered to join the newly revived Double 0 program. But when a mission to stop a rogue agent ends in tragedy, he must join forces with his reluctant mentor Greenway to expose a deep conspiracy and stop a looming coup at the heart of the State.BECOME 007 Discover a new standalone, re-imagined James Bond origin story, and the events that lead an audacious young hero to become the best MI6 agent.A THRILLING ESPIONAGE ADVENTURE Embark on missions in breathtaking locations, drive iconic vehicles, and dive into a cinematic adventure in pursuit of a rogue agent who’s always one step ahead.SPYING, YOUR WAYGo silent or go loud. Whether fighting with fists or firepower, using gadgets to infiltrate, or bluffing your way past guards, the approach is entirely up to you.WELCOME TO MI6 Test your skills and replay your favorite missions with additional modifiers, for endless espionage fun!",
+      "image": "https://m.media-amazon.com/images/I/B1Sm8+cxjXL._SX960_QL65_FMwebp_.png",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
@@ -484,25 +522,6 @@
       ]
     },
     {
-      "id": "prime-adventure-time-pirates-of-the-enchiridion",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Adventure Time: Pirates of the Enchiridion",
-      "slug": "adventure-time-pirates-of-the-enchiridion",
-      "storeUrl": "https://luna.amazon.com/detail/B09HRDYHLJ?ref=pghq&r=web&autoplay=1",
-      "seller": "Prime Gaming",
-      "description": "Ahoy! The Land of Ooo is underwater and it’s up to Finn and Jake to find out why. Join our heroes as they explore the high seas, search for hidden clues, interrogate shady suspects and fight pirates to solve the mystery and save their waterlogged world!Key Features:• Explore the Land of Ooo freely, discover secrets and collect loot with playable fan-favourite characters, Finn, Jake, BMO and Marceline.• Set sail across the high seas between kingdoms and venture into uncharted territories to figure out what’s going on.• Upgrade your heroes, use items, spells, potions and unique ultimate hero abilities to battle bad guys in fast-paced tactical combat.• An all new Adventure Time story, voiced by the series cast.",
-      "image": "https://m.media-amazon.com/images/I/B12vF1AytES._SX960_QL65_FMwebp_.png",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Amazon Luna"
-      ]
-    },
-    {
       "id": "prime-abriss-build-to-destroy",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -560,22 +579,22 @@
       ]
     },
     {
-      "id": "prime-arcadia-fallen",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Arcadia Fallen",
-      "slug": "arcadia-fallen",
-      "storeUrl": "https://luna.amazon.com/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae?g=s&ingress=amzn&ref_=SM_ArcadiaFallen_S01_FGWP_CRWN",
-      "seller": "Prime Gaming",
-      "description": "When a young alchemist apprentice is unwillingly bound to an illegal spirit, they suddenly find themselves tied up in a war between humanity and magic, and must join a group of unlikely heroes to escape their own doom, hopefully saving the world along the way.FeaturesVenture on a journey with no bad endings. Your decisions will never keep you from going on but may influence what you will have to endure before you reach your goal.Dialogue options with tone labels. You decide whether your character is shy, bold, or the type to make a joke of any situation.Whether you want to become a master of alchemy, engage in a romance, or discover the mysteries of the world; how you spend your time is up to you.Create your alchemist in your own image or play out a fantasy.You decide how traumatic events sculpt and grow your alchemist's personality. When faced with a tragedy, will you be benevolent, or will you be vengeful?Spend time with your companions to build a deep platonic relationship or engage in a romance (LGBTQ+ friendly).You decide how you want to romance someone.Use your alchemy skills to solve crises, assist your companions, and change the world around you.Take on powerful demons with your alchemy skills and the help of an ancient artifact.",
-      "image": "https://m.media-amazon.com/images/I/B1peHjIsVxL._SX1600_._AGmerlin_._FMwebp_.jpg",
-      "originalPrice": null,
+      "id": "steam-3843",
+      "store": "steam",
+      "storeName": "Steam",
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+      "slug": "3843",
+      "storeUrl": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "seller": "Steam",
+      "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+      "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+      "originalPrice": 699,
       "discountPrice": 0,
       "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
+      "offerStart": "2026-12-14T09:06:46.000Z",
+      "offerEnd": "2026-12-15T23:59:00.000Z",
       "platforms": [
-        "Amazon Games App"
+        "PC"
       ]
     },
     {
