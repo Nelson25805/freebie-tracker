@@ -1,45 +1,45 @@
 {
-  "fetchedAt": "2026-12-17T14:59:14.492Z",
-  "totalFree": 27,
+  "fetchedAt": "2026-12-17T19:04:30.347Z",
+  "totalFree": 28,
   "totalUpcoming": 1,
   "games": [
     {
       "id": "b5d4165634b946f2a40e5162a7b6288f",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 2 - Holiday Sale 2026",
+      "title": "My Time at Sandrock",
       "slug": "holidaysale-mysterygame2-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 2 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "My Time at Sandrock",
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-17T16:00:00.000Z",
       "offerEnd": "2026-12-18T16:00:00.000Z"
     },
     {
-      "id": "641526672f1141f68b0c0d2ae293e523",
+      "id": "7b086ec5e2da42aa95a0197c4bea79e2",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Skull and Bones Deluxe Edition",
-      "slug": "holidaysale-mysterygame1-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame1-2026",
+      "title": "Mystery Game 3 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame3-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Skull and Bones Deluxe Edition",
-      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "description": "Mystery Game 3 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-10T16:00:00.000Z",
-      "offerEnd": "2026-12-17T16:00:00.000Z"
+      "status": "upcoming",
+      "offerStart": "2026-12-18T16:00:00.000Z",
+      "offerEnd": "2026-12-19T16:00:00.000Z"
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
@@ -102,6 +102,25 @@
         "PS4"
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+      "id": "prime-bloodshed",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Bloodshed",
+      "slug": "bloodshed",
+      "storeUrl": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
+      "seller": "Prime Gaming",
+      "description": "Bloodshed is an exhilarating fusion of Roguelite elements merged with retro-styled visuals and first-person “Survivors-like” frenetic combat action: Face endless waves of undead foes, collect experience points, and upgrade your skills and weapons in a battle to survive the night. Even after death, you keep your hard-earned money which can be exchanged for persistent improvements and unlockable content, allowing you to progress further while adding depth to the overall gameplay.",
+      "image": "https://m.media-amazon.com/images/I/C1CGw3fLe+L._SX1600_._AGmerlin_._FMwebp_.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Epic Games"
+      ]
     },
     {
       "id": "prime-arcadia-fallen",
@@ -370,6 +389,25 @@
       ]
     },
     {
+      "id": "prime-what-do-you-meme-the-party-video-game",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "What Do You Meme?® The Party Video Game",
+      "slug": "what-do-you-meme-the-party-video-game",
+      "storeUrl": "https://luna.amazon.com/detail/B0HW9L6B1J?ref=pghq&r=web&autoplay=1",
+      "seller": "Prime Gaming",
+      "description": "It’s time to plan your next game night! What Do You Meme?® The Video Game brings the laugh-out-loud tabletop experience you know and love, supercharged for your TV screen. Just grab your phone, scan the room code, and start playing together in seconds.TURN YOUR PHONE INTO THE PERFECT CONTROLLERCompete with up to 8 players in the high-energy digital party game made for the couch. With our seamless web-based controller system, anyone with a smartphone or tablet can instantly join the fun! Players secretly select their caption cards on their devices while the rotating Judge picks the funniest match on the main screen.DISCOVER ENDLESS LAUGHS WITH A DECK FOR EVERY OCCASIONGo beyond your wildest imagination with a massive digital library of content. The base game is packed with 1,000 text-based Caption Cards and 250 high-quality Photo Cards, featuring the world’s most recognizable memes. Whether you are hosting a lively late-night party or a wholesome family Sunday, you can tailor the deck to your crowd with fully customizable decks.GREAT FOR STREAMERSPlay along with your friends or community through online streaming! Easily share your screen over platforms such as Twitch and Discord to play remotely.",
+      "image": "https://m.media-amazon.com/images/I/C1AVkF9VSxL._SX960_QL65_FMwebp_.png",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Amazon Luna"
+      ]
+    },
+    {
       "id": "prime-crisis-line-london",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -446,22 +484,22 @@
       ]
     },
     {
-      "id": "prime-disney-epic-mickey-rebrushed",
+      "id": "prime-the-coma-2b-catacomb",
       "store": "prime",
       "storeName": "Prime Gaming",
-      "title": "Disney Epic Mickey: Rebrushed",
-      "slug": "disney-epic-mickey-rebrushed",
-      "storeUrl": "https://luna.amazon.com/detail/B0HPLXB8Z9?ref=pghq&r=web&autoplay=1",
+      "title": "The Coma 2B: Catacomb",
+      "slug": "the-coma-2b-catacomb",
+      "storeUrl": "https://luna.amazon.com/claims/thecoma2b-epic/dp/amzn1.pg.item.08bfb8e1-91bb-468e-a10b-9604a8956d7b?g=s&ingress=amzn&ref_=SM_TheComa2BCatacomb_S01_FGWP_CRWN",
       "seller": "Prime Gaming",
-      "description": "Disney Epic Mickey: Rebrushed brings the magic of Disney to life in a vibrant 3D platformer. This beautiful remake sends Mickey Mouse on an epic journey through Wasteland, a realm of forgotten Disney characters. As Mickey, you will dive into a fantastical world and, armed with paint and thinner, shape your adventure and the fate of this alternate world.Every stroke of your magic brush matters! Use paint to restore beauty and harmony or thinner to alter your environment and uncover hidden secrets. Your choices influence Mickey's destiny and change the outcome of this artistic odyssey. Will you become the epic hero Wasteland needs?Encounter various iconic characters like Oswald the Lucky Rabbit, Walt Disney’s first creation, as you travel between lands in Wasteland. Collect virtual Disney pins, tackle creative challenges, and uncover secrets, all while exploring classic platforming levels inspired by animated films and shorts.Originally envisioned by Warren Spector, reimagined by Purple Lamp, Disney Epic Mickey: Rebrushed employs state-of-the-art visuals and improved controls to breathe new life into a beloved classic. Experience new movement skills for Mickey, such as dash, ground pound and sprinting. The game’s compelling story makes it an unforgettable adventure for long-time fans and newcomers alike. Join Mickey Mouse and unravel the mysteries of Wasteland in this homage to Disney's legacy.",
-      "image": "https://m.media-amazon.com/images/I/D13p4TYBEfL._SX960_QL65_FMwebp_.png",
+      "description": "The Coma 2B: Catacomb is a Korean survival horror adventure. It is the back story to the previous game, The Coma 2: Vicious Sisters, and a story bridge for the full series. You return as Youngho, the hero from The Coma 1, as you once again venture forth into the terrifying mirror dimension...",
+      "image": "https://m.media-amazon.com/images/I/A1oHZdDJVaL._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
       "offerStart": null,
       "offerEnd": null,
       "platforms": [
-        "Amazon Luna"
+        "Epic Games"
       ]
     },
     {
@@ -493,25 +531,6 @@
       "seller": "Prime Gaming",
       "description": "In Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world.Improvements4k ResolutionImproved character modelsModernised control scheme + interface overhaulRemastered audioWarhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLCChaos Unleashed Map PackDreadnought Assault DLCIron Hand Veteran Chapter Pack DLCDeath Guard Champion Chapter Pack DLCGolden Relic BolterGolden Relic ChainswordPower SwordBlood Angels Veteran Armour SetSalamanders Veteran Armour SetAlpha Legion Champion Armour SetLegion of the Damned Armour SetEmperor's Elite PackTraitor Legions PackForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality",
       "image": "https://m.media-amazon.com/images/I/91bVx5NcCgL._SX1600_._AGmerlin_._FMwebp_.jpg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Epic Games"
-      ]
-    },
-    {
-      "id": "prime-bloodshed",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Bloodshed",
-      "slug": "bloodshed",
-      "storeUrl": "https://luna.amazon.com/claims/bloodshed-epic/dp/amzn1.pg.item.8082fced-7c83-4d27-a959-3e9cea09feed?g=s&ingress=amzn&ref_=SM_Bloodshed_S01_FGWP_CRWN",
-      "seller": "Prime Gaming",
-      "description": "Bloodshed is an exhilarating fusion of Roguelite elements merged with retro-styled visuals and first-person “Survivors-like” frenetic combat action: Face endless waves of undead foes, collect experience points, and upgrade your skills and weapons in a battle to survive the night. Even after death, you keep your hard-earned money which can be exchanged for persistent improvements and unlockable content, allowing you to progress further while adding depth to the overall gameplay.",
-      "image": "https://m.media-amazon.com/images/I/C1CGw3fLe+L._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
