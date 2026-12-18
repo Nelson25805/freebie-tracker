@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-17T23:39:58.128Z",
-  "totalFree": 28,
+  "fetchedAt": "2026-12-18T14:47:47.570Z",
+  "totalFree": 29,
   "totalUpcoming": 1,
   "games": [
     {
@@ -40,6 +40,25 @@
       "status": "upcoming",
       "offerStart": "2026-12-18T16:00:00.000Z",
       "offerEnd": "2026-12-19T16:00:00.000Z"
+    },
+    {
+      "id": "gog-circle-empires",
+      "store": "gog",
+      "storeName": "GOG",
+      "title": "Circle Empires",
+      "slug": "circle_empires",
+      "storeUrl": "https://www.gog.com/en/game/circle_empires",
+      "seller": "GOG",
+      "description": "By clicking the ‘Add to library’ button, I agree to receive marketing communications from GOG on my email address and through GOG services and GOG’s Trusted Partners’ services, to get Circle Empires. See our Privacy policy.",
+      "image": "https://images.gog-statics.com/669488b4dde28b7b866ba292b61a28b4c87bc8e65f26fcfcc251da26cde68b4a_giveaway_465w.webp",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": "2026-12-18T14:35:52.907Z",
+      "offerEnd": "2026-12-21T14:00:59.907Z",
+      "platforms": [
+        "PC"
+      ]
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
