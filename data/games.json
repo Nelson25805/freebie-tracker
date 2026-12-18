@@ -1,45 +1,45 @@
 {
-  "fetchedAt": "2026-12-18T14:47:47.570Z",
-  "totalFree": 29,
+  "fetchedAt": "2026-12-18T18:53:13.716Z",
+  "totalFree": 31,
   "totalUpcoming": 1,
   "games": [
-    {
-      "id": "b5d4165634b946f2a40e5162a7b6288f",
-      "store": "epic",
-      "storeName": "Epic Games Store",
-      "title": "My Time at Sandrock",
-      "slug": "holidaysale-mysterygame2-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame2-2026",
-      "seller": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "description": "My Time at Sandrock",
-      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-      "originalPrice": 0,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-17T16:00:00.000Z",
-      "offerEnd": "2026-12-18T16:00:00.000Z"
-    },
     {
       "id": "7b086ec5e2da42aa95a0197c4bea79e2",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 3 - Holiday Sale 2026",
+      "title": "PlateUp!",
       "slug": "holidaysale-mysterygame3-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame3-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 3 - Holiday Sale 2026",
+      "description": "PlateUp!",
+      "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+      "originalPrice": 0,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": "2026-12-18T16:00:00.000Z",
+      "offerEnd": "2026-12-19T16:00:00.000Z"
+    },
+    {
+      "id": "72467132b3e742c79481a79eaf6c9acc",
+      "store": "epic",
+      "storeName": "Epic Games Store",
+      "title": "Mystery Game 4 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame4-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
+      "seller": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "description": "Mystery Game 4 - Holiday Sale 2026",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "originalPrice": 0,
       "discountPrice": 0,
       "status": "upcoming",
-      "offerStart": "2026-12-18T16:00:00.000Z",
-      "offerEnd": "2026-12-19T16:00:00.000Z"
+      "offerStart": "2026-12-19T16:00:00.000Z",
+      "offerEnd": "2026-12-20T16:00:00.000Z"
     },
     {
       "id": "gog-circle-empires",
@@ -55,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-18T14:35:52.907Z",
-      "offerEnd": "2026-12-21T14:00:59.907Z",
+      "offerEnd": "2026-12-21T14:00:59.836Z",
       "platforms": [
         "PC"
       ]
@@ -557,6 +557,44 @@
       "offerEnd": null,
       "platforms": [
         "Epic Games"
+      ]
+    },
+    {
+      "id": "steam-3896",
+      "store": "steam",
+      "storeName": "Steam",
+      "title": "Vampire Party (Steam) Giveaway",
+      "slug": "3896",
+      "storeUrl": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+      "seller": "Steam",
+      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "originalPrice": 199,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": "2026-12-18T12:18:18.000Z",
+      "offerEnd": "2026-12-20T23:59:00.000Z",
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "steam-2994",
+      "store": "steam",
+      "storeName": "Steam",
+      "title": "Breathedge (Steam) Key Giveaway",
+      "slug": "2994",
+      "storeUrl": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "seller": "Steam",
+      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+      "originalPrice": 2499,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": "2026-12-18T09:00:56.000Z",
+      "offerEnd": "2026-12-19T23:59:00.000Z",
+      "platforms": [
+        "PC"
       ]
     },
     {
