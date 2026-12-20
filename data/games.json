@@ -1,45 +1,45 @@
 {
-  "fetchedAt": "2026-12-20T14:11:04.275Z",
-  "totalFree": 30,
+  "fetchedAt": "2026-12-20T18:23:49.831Z",
+  "totalFree": 29,
   "totalUpcoming": 1,
   "games": [
     {
       "id": "81a75596086e4f83892d91474be74590",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "title": "Graveyard Keeper",
       "slug": "holidaysale-mysterygame5-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 5 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "Graveyard Keeper",
+      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-20T16:00:00.000Z",
       "offerEnd": "2026-12-21T16:00:00.000Z"
     },
     {
-      "id": "72467132b3e742c79481a79eaf6c9acc",
+      "id": "74af9838712c44f7a8c3fd70a42b8acb",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "1000xRESIST",
-      "slug": "holidaysale-mysterygame4-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame4-2026",
+      "title": "Mystery Game 6 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame6-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "1000xRESIST",
-      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "description": "Mystery Game 6 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-19T16:00:00.000Z",
-      "offerEnd": "2026-12-20T16:00:00.000Z"
+      "status": "upcoming",
+      "offerStart": "2026-12-21T16:00:00.000Z",
+      "offerEnd": "2026-12-22T16:00:00.000Z"
     },
     {
       "id": "gog-circle-empires",
@@ -55,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-18T14:35:52.907Z",
-      "offerEnd": "2026-12-21T14:01:00.234Z",
+      "offerEnd": "2026-12-21T14:00:59.571Z",
       "platforms": [
         "PC"
       ]
@@ -557,25 +557,6 @@
       "offerEnd": null,
       "platforms": [
         "Epic Games"
-      ]
-    },
-    {
-      "id": "steam-3896",
-      "store": "steam",
-      "storeName": "Steam",
-      "title": "Vampire Party (Steam) Giveaway",
-      "slug": "3896",
-      "storeUrl": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-      "seller": "Steam",
-      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-      "originalPrice": 199,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-18T12:18:18.000Z",
-      "offerEnd": "2026-12-20T23:59:00.000Z",
-      "platforms": [
-        "PC"
       ]
     },
     {
