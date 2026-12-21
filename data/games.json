@@ -1,64 +1,45 @@
 {
-  "fetchedAt": "2026-12-20T23:26:34.026Z",
-  "totalFree": 29,
+  "fetchedAt": "2026-12-21T17:39:48.623Z",
+  "totalFree": 28,
   "totalUpcoming": 1,
   "games": [
     {
-      "id": "81a75596086e4f83892d91474be74590",
+      "id": "b2472cbf4aba450cb3b11381e23636a8",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Graveyard Keeper",
-      "slug": "holidaysale-mysterygame5-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame5-2026",
+      "title": "Mystery Game 7 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame7-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame7-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Graveyard Keeper",
-      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "description": "Mystery Game 7 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-20T16:00:00.000Z",
-      "offerEnd": "2026-12-21T16:00:00.000Z"
+      "status": "upcoming",
+      "offerStart": "2026-12-22T16:00:00.000Z",
+      "offerEnd": "2026-12-23T16:00:00.000Z"
     },
     {
       "id": "74af9838712c44f7a8c3fd70a42b8acb",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 6 - Holiday Sale 2026",
+      "title": "Demonic Mahjong",
       "slug": "holidaysale-mysterygame6-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 6 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "Demonic Mahjong",
+      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-21T16:00:00.000Z",
       "offerEnd": "2026-12-22T16:00:00.000Z"
-    },
-    {
-      "id": "gog-circle-empires",
-      "store": "gog",
-      "storeName": "GOG",
-      "title": "Circle Empires",
-      "slug": "circle_empires",
-      "storeUrl": "https://www.gog.com/en/game/circle_empires",
-      "seller": "GOG",
-      "description": "By clicking the ‘Add to library’ button, I agree to receive marketing communications from GOG on my email address and through GOG services and GOG’s Trusted Partners’ services, to get Circle Empires. See our Privacy policy.",
-      "image": "https://images.gog-statics.com/669488b4dde28b7b866ba292b61a28b4c87bc8e65f26fcfcc251da26cde68b4a_giveaway_465w.webp",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-18T14:35:52.907Z",
-      "offerEnd": "2026-12-21T14:00:59.696Z",
-      "platforms": [
-        "PC"
-      ]
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
