@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T15:40:43.793Z",
-  "totalFree": 28,
-  "totalUpcoming": 2,
+  "fetchedAt": "2026-12-22T20:28:53.187Z",
+  "totalFree": 29,
+  "totalUpcoming": 1,
   "games": [
     {
       "id": "b2472cbf4aba450cb3b11381e23636a8",
@@ -18,7 +18,7 @@
       "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-22T16:00:00.000Z",
       "offerEnd": "2026-12-23T16:00:00.000Z"
     },
@@ -40,25 +40,6 @@
       "status": "upcoming",
       "offerStart": "2026-12-23T16:00:00.000Z",
       "offerEnd": "2026-12-24T16:00:00.000Z"
-    },
-    {
-      "id": "74af9838712c44f7a8c3fd70a42b8acb",
-      "store": "epic",
-      "storeName": "Epic Games Store",
-      "title": "Demonic Mahjong",
-      "slug": "holidaysale-mysterygame6-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame6-2026",
-      "seller": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "description": "Demonic Mahjong",
-      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
-      "originalPrice": 0,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-21T16:00:00.000Z",
-      "offerEnd": "2026-12-22T16:00:00.000Z"
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
@@ -121,6 +102,25 @@
         "PS4"
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+      "id": "prime-warhammer-40-000-space-marine-master-crafted-edition",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
+      "slug": "warhammer-40-000-space-marine-master-crafted-edition",
+      "storeUrl": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
+      "seller": "Prime Gaming",
+      "description": "In Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world.Improvements4k ResolutionImproved character modelsModernised control scheme + interface overhaulRemastered audioWarhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLCChaos Unleashed Map PackDreadnought Assault DLCIron Hand Veteran Chapter Pack DLCDeath Guard Champion Chapter Pack DLCGolden Relic BolterGolden Relic ChainswordPower SwordBlood Angels Veteran Armour SetSalamanders Veteran Armour SetAlpha Legion Champion Armour SetLegion of the Damned Armour SetEmperor's Elite PackTraitor Legions PackForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality",
+      "image": "https://m.media-amazon.com/images/I/91bVx5NcCgL._SX1600_._AGmerlin_._FMwebp_.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Epic Games"
+      ]
     },
     {
       "id": "prime-bloodshed",
@@ -503,6 +503,25 @@
       ]
     },
     {
+      "id": "prime-unrailed-",
+      "store": "prime",
+      "storeName": "Prime Gaming",
+      "title": "Unrailed!",
+      "slug": "unrailed-",
+      "storeUrl": "https://luna.amazon.com/claims/unrailed-epic/dp/amzn1.pg.item.1658c16c-6336-4076-a210-d4d58f5a7f89?g=s&ingress=amzn&ref_=SM_Unrailed_S01_FGWP_CRWN",
+      "seller": "Prime Gaming",
+      "description": "BUILD A TRACK FURTHER THAN EVER BEFORE!Unrailed! is a chaotic online and couch co-op multiplayer railroad construction game where you work together with your friends as a team to build a train track across endless procedurally generated worlds. Master encounters with its inhabitants, upgrade your train and keep it from derailing!Gather resources and craft tracks to extend your railroad to prevent your train from reaching the end. But watch out - there is only one tool of each type. Co-operation and co-ordination of your team is essential to survive this increasingly challenging journey!PLOUGH YOUR WAY THROUGH THE WORLDEvery world is unique! You and your team will have to master ever new challenges to stay on track!ATTACH NEW WAGONS TO MASTER THE UNKNOWNUpgrade your train to be prepared for whatever is about to come. Get an atomic engine, upgrade your crafting wagon, attach a supercharger or choose from a vast range of other options.PLAY WITH OR AGAINST YOUR FRIENDS!Play cooperatively with up to four players in a single team or challenge the co-op skills of your friends in a two versus two game.OVERVIEWAn intense and chaotic railroad construction experienceOnline and local couch co-op multiplayer (also mixing both possible)Procedurally generated worlds with 4 different difficulty levelsDynamic weather system & day and night cycleGame modes: Endless, Quick, Sandbox (up to 4 players) and Versus (2 vs 2 players)Distinct biomes (5+)A bunch of upgradable wagons (10+) to modify your train in Endless modeUnlockable charactersA replay systemOnline highscores with replaysSimple controls & split keyboard and split controller modeBlocky to the core",
+      "image": "https://m.media-amazon.com/images/I/81kXEEp-cRL._SX1600_._AGmerlin_._FMwebp_.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "free",
+      "offerStart": null,
+      "offerEnd": null,
+      "platforms": [
+        "Epic Games"
+      ]
+    },
+    {
       "id": "prime-the-coma-2b-catacomb",
       "store": "prime",
       "storeName": "Prime Gaming",
@@ -531,25 +550,6 @@
       "seller": "Prime Gaming",
       "description": "ABRISS is a physics-destruction puzzle game for PC.Build structures from parts to let them crash into your targets. Unlock new parts, destroy more, witness entropy at its worst in digital-brutalist cityscapes. Build to destroy.Choose from parts with different weights, forms and functions to build a structure.Thruster + Connector + Bomb? You just built a rocket.Thruster + Rotator + Laser? You just built a rotating laser rocket.Pillar + Connector + Ultra Heavy Cube? That's a giant hammer.Be creative and resourceful with the parts you get, try to destroy the target with less parts or in a more elegant way - it's going to be a spectacle any way you do it.\nTry to hit the main targets to win a level in campaign mode. Destroy an armored wall first so you can then shoot through the hole into the vulnerable center. Try to hit a bomb in the environment. Use environment mechanics like the giant Pistons to catapult Ultra Heavy Cubes into a target. Or just throw everything you have at your targets - that might just work too.",
       "image": "https://m.media-amazon.com/images/I/A1BOiKPDnGL._SX1600_._AGmerlin_._FMwebp_.jpg",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": null,
-      "offerEnd": null,
-      "platforms": [
-        "Epic Games"
-      ]
-    },
-    {
-      "id": "prime-warhammer-40-000-space-marine-master-crafted-edition",
-      "store": "prime",
-      "storeName": "Prime Gaming",
-      "title": "Warhammer 40,000: Space Marine - Master Crafted Edition",
-      "slug": "warhammer-40-000-space-marine-master-crafted-edition",
-      "storeUrl": "https://luna.amazon.com/claims/warhammer-40000-space-marine-master-crafted-edition-epic/dp/amzn1.pg.item.9b981c9b-719c-4b12-b52e-d7c47ceeabab?g=s&ingress=amzn&ref_=SM_Warhammer40000SpaceMarineMasterCraftedEdition_S01_FGWP_CRWN",
-      "seller": "Prime Gaming",
-      "description": "In Warhammer 40,000: Space Marine you are captain Titus, a Space Marine of the Ultramarines chapter and a seasoned veteran of countless battles. A millions-strong Ork horde has invaded an Imperial forge world, one of the planet-sized factories where the war machines for humanity's never-ending battle for survival are created. Losing this planet is not an option, but a darker and far more evil threat is lurking large in the shadows of this world.Improvements4k ResolutionImproved character modelsModernised control scheme + interface overhaulRemastered audioWarhammer 40,000: Space Marine – Master Crafted Edition includes the original Space Marine game & all DLCChaos Unleashed Map PackDreadnought Assault DLCIron Hand Veteran Chapter Pack DLCDeath Guard Champion Chapter Pack DLCGolden Relic BolterGolden Relic ChainswordPower SwordBlood Angels Veteran Armour SetSalamanders Veteran Armour SetAlpha Legion Champion Armour SetLegion of the Damned Armour SetEmperor's Elite PackTraitor Legions PackForm your own Space Marine squad or Chaos Space Marine warband and face off in 8 vs 8 online matches. Gain experience and unlock new weapons and armor to customize the devastator, assault, and tactical marine classes. Supports Cross-Play functionality",
-      "image": "https://m.media-amazon.com/images/I/91bVx5NcCgL._SX1600_._AGmerlin_._FMwebp_.jpg",
       "originalPrice": null,
       "discountPrice": 0,
       "status": "free",
