@@ -1,8 +1,27 @@
 {
-  "fetchedAt": "2026-12-23T00:27:41.034Z",
+  "fetchedAt": "2026-12-23T15:38:26.157Z",
   "totalFree": 29,
-  "totalUpcoming": 1,
+  "totalUpcoming": 2,
   "games": [
+    {
+      "id": "b515df1279a240a493e3841f3e6a0dc3",
+      "store": "epic",
+      "storeName": "Epic Games Store",
+      "title": "Mystery Game 9 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame9-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
+      "seller": "PC",
+      "platforms": [
+        "PC"
+      ],
+      "description": "Mystery Game 9 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "originalPrice": 0,
+      "discountPrice": 0,
+      "status": "upcoming",
+      "offerStart": "2026-12-24T16:00:00.000Z",
+      "offerEnd": "2026-12-25T16:00:00.000Z"
+    },
     {
       "id": "b2472cbf4aba450cb3b11381e23636a8",
       "store": "epic",
@@ -26,15 +45,15 @@
       "id": "86cc1add6fcb4338a3507126ecb8c12b",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 8 - Holiday Sale 2026",
+      "title": "Fortune Seller",
       "slug": "holidaysale-mysterygame8-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame8-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 8 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "Fortune Seller",
+      "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
       "originalPrice": 0,
       "discountPrice": 0,
       "status": "upcoming",
