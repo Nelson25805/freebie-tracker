@@ -1,27 +1,8 @@
 {
-  "fetchedAt": "2026-12-25T15:35:13.964Z",
+  "fetchedAt": "2026-12-25T19:49:45.623Z",
   "totalFree": 28,
-  "totalUpcoming": 2,
+  "totalUpcoming": 1,
   "games": [
-    {
-      "id": "b515df1279a240a493e3841f3e6a0dc3",
-      "store": "epic",
-      "storeName": "Epic Games Store",
-      "title": "Sea of Stars: Sunset Edition",
-      "slug": "holidaysale-mysterygame9-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame9-2026",
-      "seller": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "description": "Sea of Stars: Sunset Edition",
-      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
-      "originalPrice": 0,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-24T16:00:00.000Z",
-      "offerEnd": "2026-12-25T16:00:00.000Z"
-    },
     {
       "id": "b147a2be906141109b85a94b5a8d54e0",
       "store": "epic",
@@ -37,7 +18,7 @@
       "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-25T16:00:00.000Z",
       "offerEnd": "2026-12-26T16:00:00.000Z"
     },
@@ -74,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-25T15:23:55.275Z",
-      "offerEnd": "2026-12-28T14:01:00.275Z",
+      "offerEnd": "2026-12-28T14:01:00.534Z",
       "platforms": [
         "PC"
       ]
