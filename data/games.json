@@ -1,43 +1,43 @@
 {
-  "fetchedAt": "2026-12-26T14:48:20.280Z",
+  "fetchedAt": "2026-12-26T18:52:14.754Z",
   "totalFree": 28,
   "totalUpcoming": 1,
   "games": [
     {
-      "id": "b147a2be906141109b85a94b5a8d54e0",
+      "id": "c44e9c5a41fd409baca8acb28887ecd8",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "DEATHLOOP",
-      "slug": "holidaysale-mysterygame10-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame10-2026",
+      "title": "Mystery Game 12 - Holiday Sale 2026",
+      "slug": "holidaysale-mysterygame12-2026",
+      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame12-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "DEATHLOOP",
-      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "description": "Mystery Game 12 - Holiday Sale 2026",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-25T16:00:00.000Z",
-      "offerEnd": "2026-12-26T16:00:00.000Z"
+      "status": "upcoming",
+      "offerStart": "2026-12-27T16:00:00.000Z",
+      "offerEnd": "2026-12-28T16:00:00.000Z"
     },
     {
       "id": "a8e2ea044b3940f5ac72d4a6b287f3b4",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "title": "UNBEATABLE",
       "slug": "holidaysale-mysterygame11-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame11-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 11 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "UNBEATABLE",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-26T16:00:00.000Z",
       "offerEnd": "2026-12-27T16:00:00.000Z"
     },
@@ -55,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-25T15:23:55.275Z",
-      "offerEnd": "2026-12-28T14:00:59.285Z",
+      "offerEnd": "2026-12-28T14:00:59.889Z",
       "platforms": [
         "PC"
       ]
