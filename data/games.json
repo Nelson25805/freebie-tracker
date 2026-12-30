@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T15:54:00.409Z",
+  "fetchedAt": "2026-12-30T20:47:47.738Z",
   "totalFree": 28,
-  "totalUpcoming": 2,
+  "totalUpcoming": 5,
   "games": [
     {
       "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
@@ -23,25 +23,6 @@
       "offerEnd": "2027-01-07T16:00:00.000Z"
     },
     {
-      "id": "6530149f2d574e2a923fe059027e1473",
-      "store": "epic",
-      "storeName": "Epic Games Store",
-      "title": "The Survivalists",
-      "slug": "holidaysale-mysterygame14-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame14-2026",
-      "seller": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "description": "The Survivalists",
-      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
-      "originalPrice": 0,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-29T16:00:00.000Z",
-      "offerEnd": "2026-12-30T16:00:00.000Z"
-    },
-    {
       "id": "59e442a7230d4f5ea04d51c79d4eda1e",
       "store": "epic",
       "storeName": "Epic Games Store",
@@ -56,7 +37,7 @@
       "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-30T16:00:00.000Z",
       "offerEnd": "2026-12-31T16:00:00.000Z"
     },
@@ -74,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:01:00.136Z",
+      "offerEnd": "2027-01-02T14:01:00.117Z",
       "platforms": [
         "PC"
       ]
@@ -140,6 +121,88 @@
         "PS4"
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
+    },
+    {
+      "id": "psplus-ghost-of-y-tei-legends",
+      "store": "psplus",
+      "storeName": "PlayStation Plus",
+      "title": "Ghost of Yōtei Legends",
+      "slug": "",
+      "storeUrl": "https://store.playstation.com",
+      "seller": "PS5",
+      "description": "Team up with friends online to challenge monstrous, demonic versions of the Yōtei Six in this multiplayer game. It features two-player Story mission arcs that culminate in four-player Incursions against a demonic member of the Yōtei Six, as well as the four-player Survival mode and the Raid, the ultimate cooperative test as you take on the Dragon and Lord Saito himself. Play as one of four classes: Samurai, Archer, Mercenary, or Shinobi, each with their unique skills and unlockable armor cosmetics. Earn additional Legendary weapons and gear as you tackle higher difficulty challenges, and unwind between missions in the Legends lobby, letting you practice combat and archery, challenge your friends to a game of Zeni Hajiki, or see if you can set the high score in Bamboo Strike.",
+      "image": "https://blog.playstation.com/tachyon/2026/12/dbd9ad4891f0a91b258ff91ff44c7748bfe25678.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "upcoming",
+      "offerStart": "2027-01-05T17:00:00.000Z",
+      "offerEnd": "2027-02-02T17:00:00.000Z",
+      "platforms": [
+        "PS5"
+      ],
+      "sourcePost": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    {
+      "id": "psplus-kena-bridge-of-spirits",
+      "store": "psplus",
+      "storeName": "PlayStation Plus",
+      "title": "Kena: Bridge of Spirits",
+      "slug": "",
+      "storeUrl": "https://store.playstation.com",
+      "seller": "PS5 / PS4",
+      "description": "Immerse yourself in a story-driven action-adventure set in a charming world rich with exploration and fast-paced combat. Play as Kena, a young Spirit Guide travelling to an abandoned village in search of the sacred mountain shrine. Find and grow a team of tiny spirits known as the Rot who maintain balance by decomposing dead and rotting elements. Enhance your companions’ abilities, create new ways to manipulate the environment and uncover the secrets of a forgotten community hidden in an overgrown forest where wandering spirits are trapped.",
+      "image": "https://blog.playstation.com/tachyon/2026/12/55b1f142ac490412416ac47b7b4665b2fabd7613.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "upcoming",
+      "offerStart": "2027-01-05T17:00:00.000Z",
+      "offerEnd": "2027-02-02T17:00:00.000Z",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "sourcePost": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    {
+      "id": "psplus-party-animals",
+      "store": "psplus",
+      "storeName": "PlayStation Plus",
+      "title": "Party Animals",
+      "slug": "",
+      "storeUrl": "https://store.playstation.com",
+      "seller": "PS5",
+      "description": "Fight your friends as puppies, kittens and other fuzzy creatures in physics-based party game Party Animals. Divide up into teams or square off individually across multiple modes and maps. Settle in for some co-op or competitive fun locally, or head online for some multiplayer chaos against other animals online.&nbsp;",
+      "image": "https://blog.playstation.com/tachyon/2026/12/846b403c6a6afaf6c7f31967f1ad77e260d686f8-scaled.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "upcoming",
+      "offerStart": "2027-01-05T17:00:00.000Z",
+      "offerEnd": "2027-02-02T17:00:00.000Z",
+      "platforms": [
+        "PS5"
+      ],
+      "sourcePost": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+    },
+    {
+      "id": "psplus-tails-of-iron-2-whiskers-of-winter",
+      "store": "psplus",
+      "storeName": "PlayStation Plus",
+      "title": "Tails of Iron 2: Whiskers of Winter",
+      "slug": "",
+      "storeUrl": "https://store.playstation.com",
+      "seller": "PS5 / PS4",
+      "description": "As Arlo, young heir to the Warden of the Wastes, journey through the vast, snow-ravaged lands of the North in an epic quest to overcome the Dark Wings once and for all. Master the fast, challenging combat: evade attacks with a dodge roll, nail split-second parry bashes, and unleash an array of gruesome executions. Craft your own extensive arsenal of upgradable weaponry; strike quick with a spear, afar with a bow, or go claw-to-claw with a heavy-hitting mace. And as Warden of the Wastes, defending your lands is only half the battle. Construct and upgrade your settlement with hard-earned gold to gain access to more powerful items from the Smithy, tastier meals at the Kitchen, a wider range of powerful traps from the shoppe, and more.",
+      "image": "https://blog.playstation.com/tachyon/2026/12/65716db5eca686c59e0152b963ddb24cbeb24f6e.jpg",
+      "originalPrice": null,
+      "discountPrice": 0,
+      "status": "upcoming",
+      "offerStart": "2027-01-05T17:00:00.000Z",
+      "offerEnd": "2027-02-02T17:00:00.000Z",
+      "platforms": [
+        "PS5",
+        "PS4"
+      ],
+      "sourcePost": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
     },
     {
       "id": "prime-abriss-build-to-destroy",
