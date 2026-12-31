@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T01:07:56.566Z",
+  "fetchedAt": "2026-12-31T16:06:29.555Z",
   "totalFree": 27,
   "totalUpcoming": 5,
   "games": [
@@ -7,15 +7,15 @@
       "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
       "store": "epic",
       "storeName": "Epic Games Store",
-      "title": "Mystery Game 16 - Holiday Sale 2026",
+      "title": "PAYDAY 3",
       "slug": "holidaysale-mysterygame16-2026",
       "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame16-2026",
       "seller": "PC",
       "platforms": [
         "PC"
       ],
-      "description": "Mystery Game 16 - Holiday Sale 2026",
-      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "description": "PAYDAY 3",
+      "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
       "originalPrice": 0,
       "discountPrice": 0,
       "status": "upcoming",
@@ -55,7 +55,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:01:00.780Z",
+      "offerEnd": "2027-01-02T14:00:59.930Z",
       "platforms": [
         "PC"
       ]
