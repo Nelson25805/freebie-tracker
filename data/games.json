@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-31T16:06:29.555Z",
+  "fetchedAt": "2026-12-31T21:00:00.300Z",
   "totalFree": 27,
-  "totalUpcoming": 5,
+  "totalUpcoming": 4,
   "games": [
     {
       "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
@@ -18,28 +18,9 @@
       "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
       "originalPrice": 0,
       "discountPrice": 0,
-      "status": "upcoming",
+      "status": "free",
       "offerStart": "2026-12-31T16:00:00.000Z",
       "offerEnd": "2027-01-07T16:00:00.000Z"
-    },
-    {
-      "id": "59e442a7230d4f5ea04d51c79d4eda1e",
-      "store": "epic",
-      "storeName": "Epic Games Store",
-      "title": "Another Crab's Treasure",
-      "slug": "holidaysale-mysterygame15-2026",
-      "storeUrl": "https://store.epicgames.com/p/holidaysale-mysterygame15-2026",
-      "seller": "PC",
-      "platforms": [
-        "PC"
-      ],
-      "description": "Another Crab's Treasure",
-      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-      "originalPrice": 0,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-30T16:00:00.000Z",
-      "offerEnd": "2026-12-31T16:00:00.000Z"
     },
     {
       "id": "gog-anna-s-quest",
@@ -55,7 +36,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:00:59.930Z",
+      "offerEnd": "2027-01-02T14:00:59.718Z",
       "platforms": [
         "PC"
       ]
