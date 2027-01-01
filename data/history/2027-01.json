@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "updatedAt": "2027-01-01T01:29:13.372Z",
+  "updatedAt": "2027-01-01T16:27:54.037Z",
   "games": {
     "bc46e442de0b4d2aaf317a947e1c0ce1": {
       "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
@@ -21,7 +21,7 @@
       "offerStart": "2026-12-31T16:00:00.000Z",
       "offerEnd": "2027-01-07T16:00:00.000Z",
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "gog-anna-s-quest": {
       "id": "gog-anna-s-quest",
@@ -37,12 +37,12 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:00:59.459Z",
+      "offerEnd": "2027-01-02T14:00:59.447Z",
       "platforms": [
         "PC"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition": {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
@@ -65,7 +65,7 @@
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "psplus-dragon-ball-xenoverse-2": {
       "id": "psplus-dragon-ball-xenoverse-2",
@@ -88,7 +88,7 @@
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "psplus-amnesia-the-bunker": {
       "id": "psplus-amnesia-the-bunker",
@@ -110,7 +110,7 @@
       ],
       "sourcePost": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-abriss-build-to-destroy": {
       "id": "prime-abriss-build-to-destroy",
@@ -131,7 +131,7 @@
         "Epic Games"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-warhammer-40-000-space-marine-master-crafted-edition": {
       "id": "prime-warhammer-40-000-space-marine-master-crafted-edition",
@@ -152,7 +152,7 @@
         "Epic Games"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-bloodshed": {
       "id": "prime-bloodshed",
@@ -173,7 +173,7 @@
         "Epic Games"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-warbreeds": {
       "id": "prime-warbreeds",
@@ -194,7 +194,7 @@
         "GOG"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-ea-sports-madden-nfl-27": {
       "id": "prime-ea-sports-madden-nfl-27",
@@ -215,7 +215,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-warhammer-40-000-space-marine-2": {
       "id": "prime-warhammer-40-000-space-marine-2",
@@ -236,7 +236,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-007-first-light": {
       "id": "prime-007-first-light",
@@ -257,7 +257,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-catan": {
       "id": "prime-catan",
@@ -278,7 +278,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-nba-the-run": {
       "id": "prime-nba-the-run",
@@ -299,7 +299,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-lego-star-wars-the-skywalker-saga": {
       "id": "prime-lego-star-wars-the-skywalker-saga",
@@ -320,7 +320,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-mixtape": {
       "id": "prime-mixtape",
@@ -341,7 +341,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-kingdom-come-deliverance-ii": {
       "id": "prime-kingdom-come-deliverance-ii",
@@ -362,7 +362,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-mouse-p-i-for-hire": {
       "id": "prime-mouse-p-i-for-hire",
@@ -383,7 +383,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-pink-panther-diamond-heist": {
       "id": "prime-pink-panther-diamond-heist",
@@ -404,7 +404,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-what-do-you-meme-the-party-video-game": {
       "id": "prime-what-do-you-meme-the-party-video-game",
@@ -425,7 +425,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-crisis-line-london": {
       "id": "prime-crisis-line-london",
@@ -446,7 +446,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-azul": {
       "id": "prime-azul",
@@ -467,7 +467,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-sushi-go-party-": {
       "id": "prime-sushi-go-party-",
@@ -488,7 +488,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-dog-man-bark-in-action": {
       "id": "prime-dog-man-bark-in-action",
@@ -509,7 +509,7 @@
         "Amazon Luna"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-construction-simulator-3": {
       "id": "prime-construction-simulator-3",
@@ -530,7 +530,7 @@
         "GOG"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-unrailed-": {
       "id": "prime-unrailed-",
@@ -551,7 +551,7 @@
         "Epic Games"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     },
     "prime-the-coma-2b-catacomb": {
       "id": "prime-the-coma-2b-catacomb",
@@ -572,7 +572,7 @@
         "Epic Games"
       ],
       "firstSeen": "2027-01-01T01:29:13.372Z",
-      "lastSeen": "2027-01-01T01:29:13.372Z"
+      "lastSeen": "2027-01-01T16:27:54.037Z"
     }
   }
 }
