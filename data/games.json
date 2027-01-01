@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T16:27:54.037Z",
+  "fetchedAt": "2027-01-01T21:23:26.342Z",
   "totalFree": 27,
   "totalUpcoming": 4,
   "games": [
@@ -36,7 +36,7 @@
       "discountPrice": 0,
       "status": "free",
       "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:00:59.447Z",
+      "offerEnd": "2027-01-02T14:01:00.038Z",
       "platforms": [
         "PC"
       ]
