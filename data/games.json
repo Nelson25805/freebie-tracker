@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2027-01-02T01:19:05.850Z",
-  "totalFree": 27,
+  "fetchedAt": "2027-01-02T15:10:55.462Z",
+  "totalFree": 26,
   "totalUpcoming": 4,
   "games": [
     {
@@ -21,25 +21,6 @@
       "status": "free",
       "offerStart": "2026-12-31T16:00:00.000Z",
       "offerEnd": "2027-01-07T16:00:00.000Z"
-    },
-    {
-      "id": "gog-anna-s-quest",
-      "store": "gog",
-      "storeName": "GOG",
-      "title": "Anna's Quest",
-      "slug": "annas_quest",
-      "storeUrl": "https://www.gog.com/en/game/annas_quest",
-      "seller": "GOG",
-      "description": "By clicking the ‘Add to library’ button, I agree to receive marketing communications from GOG on my email address and through GOG services and GOG’s Trusted Partners’ services, to get Anna's Quest. See our Privacy policy.",
-      "image": "https://images.gog-statics.com/248fcfe9a1e4070de8ea98353f10330d9e6037fa915c775455ee2e53f276f4b2_giveaway_465w.webp",
-      "originalPrice": null,
-      "discountPrice": 0,
-      "status": "free",
-      "offerStart": "2026-12-30T15:42:41.136Z",
-      "offerEnd": "2027-01-02T14:01:00.645Z",
-      "platforms": [
-        "PC"
-      ]
     },
     {
       "id": "psplus-tony-hawk-s-pro-skater-3-4-cross-gen-edition",
